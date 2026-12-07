@@ -1,0 +1,39 @@
+- id: "segnale-1"
+  segnale: "2 fischi o squilli di sirena"
+  semaforo: "Rosso"
+  azione: "Andate sulla linea di tiro. Non si incocca e non si alza l'arco."
+  capitolo: "6.2"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "segnale-2"
+  segnale: "1 fischio o squillo (10 secondi dopo)"
+  semaforo: "Verde"
+  azione: "Inizio del tempo di tiro: si può incoccare, mirare e scoccare."
+  capitolo: "6.2"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "segnale-3"
+  segnale: "3 fischi o squilli"
+  semaforo: "Rosso / Spento"
+  azione: "Linea libera: andate ai bersagli a contare i punti e recuperare le frecce."
+  capitolo: "6.2"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "segnale-4"
+  segnale: "4 o più segnali consecutivi (o fischio prolungato)"
+  semaforo: "Rosso"
+  azione: "STOP IMMEDIATO: pericolo sulla linea o sul campo. Smettere all'istante di tirare, abbassare l'arco e disarmare la corda lentamente senza scoccare."
+  capitolo: "6.2"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

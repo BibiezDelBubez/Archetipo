@@ -1,0 +1,35 @@
+- id: "regola-no-vuoto"
+  titolo: "Mai tirare a vuoto (dry fire)"
+  descrizione: "Rilasciare la corda senza freccia scarica tutta l'energia cinetica direttamente sui flettenti e sul riser, provocando spesso la rottura immediata dell'arco e gravi lesioni fisiche."
+  capitolo: "0.1"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "regola-puntamento"
+  titolo: "Mai puntare verso persone o verso l'alto"
+  descrizione: "L'arco si incocca e si solleva esclusivamente stando con i piedi sulla linea di tiro, rivolti verso i paglioni. Una freccia scoccata verso l'alto supera centinaia di metri ed è letale."
+  capitolo: "0.1"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "regola-carichino"
+  titolo: "Montare e smontare la corda solo con il carichino"
+  descrizione: "Non flettere mai l'arco premendolo col ginocchio o facendovi leva a terra: un flettente che sfugge torna indietro con forza devastante verso gli occhi."
+  capitolo: "12.2"
+  fonti:
+    - id: "chiltern-archery-stringer"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "regola-controllo-frecce"
+  titolo: "Controllare frecce e cocche prima di ogni tiro"
+  descrizione: "Un'asta in carbonio fessurata può esplodere sul riser penetrando nella mano dell'arco. Una cocca crepata provoca un tiro a vuoto distruttivo."
+  capitolo: "2.7"
+  fonti:
+    - id: "easton-safety-warning"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

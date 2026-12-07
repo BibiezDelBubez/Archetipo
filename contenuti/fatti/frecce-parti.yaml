@@ -1,0 +1,39 @@
+- id: "asta"
+  nome: "Asta"
+  nome_en: "Shaft"
+  in_una_riga: "Il corpo cilindrico della freccia che porta tutti gli elementi e ne determina rigidità e peso."
+  capitolo: "2.2"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "punta"
+  nome: "Punta"
+  nome_en: "Point"
+  in_una_riga: "La parte anteriore in metallo che penetra nel paglione e appesantisce la testa della freccia."
+  capitolo: "2.2"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "impennaggio"
+  nome: "Impennaggio (penne o alette)"
+  nome_en: "Fletchings / Vanes"
+  in_una_riga: "Le 3 o 4 alette posteriori che frenano la coda e stabilizzano il volo della freccia, come un volano."
+  capitolo: "2.2"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "cocca"
+  nome: "Cocca"
+  nome_en: "Nock"
+  in_una_riga: "Il pezzetto di plastica posteriore sagomato a gola che si aggancia alla corda con un clic sonoro."
+  capitolo: "2.2"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

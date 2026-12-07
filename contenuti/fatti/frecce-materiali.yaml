@@ -1,0 +1,43 @@
+- id: "legno"
+  nome: "Legno (cedro, abete, pino)"
+  pregi: "Tradizionale, affascinante, silenzioso all'uscita."
+  difetti: "Ogni asta è diversa: va selezionata e pesata per serie; può deformarsi con l'umidità; si spezza negli urti."
+  chi_lo_usa: "Longbow (obbligatorio FITArco), istintivo, arco storico."
+  capitolo: "2.4"
+  fonti:
+    - id: "fitarco-rtt-libro4-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "alluminio"
+  nome: "Alluminio (tubolare metallico)"
+  pregi: "Precisione industriale omogenea, peso consistente economico, rintracciabile con metal detector."
+  difetti: "Più pesante; se colpisce sassi o legni duri si piega in modo permanente."
+  chi_lo_usa: "Scuole tiro, corsi base principianti, tiro indoor."
+  capitolo: "2.4"
+  fonti:
+    - id: "easton-tuning-guide"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "carbonio"
+  nome: "Fibra di carbonio"
+  pregi: "Leggerissimo, rigidissimo, resistente, ritorno elastico fulmineo, traiettoria tesa."
+  difetti: "Non rilevabile dal metal detector; dopo urti può avere micro-fessure interne invisibili pericolose."
+  chi_lo_usa: "Tiro olimpico, arco nudo, compound, percorsi 3D e campagna."
+  capitolo: "2.4"
+  fonti:
+    - id: "easton-safety-warning"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "alluminio-carbonio"
+  nome: "Alluminio-carbonio composito (A/C)"
+  pregi: "Anima interna in alluminio rivestita in carbonio ad altissimo modulo: diametro ridottissimo e massima costanza."
+  difetti: "Costo elevato."
+  chi_lo_usa: "Gare internazionali di tiro alla targa all'aperto a lunga distanza (70 m)."
+  capitolo: "2.4"
+  fonti:
+    - id: "easton-shaft-selector"
+  verificato: "2026-11"
+  etichetta: "pratica"

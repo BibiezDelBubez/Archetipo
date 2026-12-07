@@ -1,0 +1,99 @@
+- id: "riser"
+  termine_it: "Riser (impugnatura)"
+  termine_en: "Riser"
+  definizione: "La parte centrale rigida dell'arco che si tiene in mano e su cui si innestano i flettenti e gli accessori."
+  capitolo: "1.1"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "flettenti"
+  termine_it: "Flettenti"
+  termine_en: "Limbs"
+  definizione: "I due bracci flessibili (superiore e inferiore) che si piegano accumulando energia cinetica."
+  capitolo: "1.1"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "brace-height"
+  termine_it: "Altezza della corda (brace height)"
+  termine_en: "Brace height"
+  definizione: "La distanza tra la corda a riposo e il punto più profondo dell'impugnatura (pivot) dell'arco montato."
+  capitolo: "11.2"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "let-off"
+  termine_it: "Let-off (scarico del peso)"
+  termine_en: "Let-off"
+  definizione: "La percentuale di peso di picco che si riduce a pieno allungo nell'arco compound grazie alle carrucole (solitamente dal 65% all'85%)."
+  capitolo: "10.3"
+  fonti:
+    - id: "lancaster-compound-letoff"
+  verificato: "2026-11"
+  etichetta: "calcolo"
+
+- id: "spine"
+  termine_it: "Spine (rigidità della freccia)"
+  termine_en: "Spine"
+  definizione: "La misura della flessione dell'asta sotto carico normalizzato. Nel carbonio e alluminio un numero più alto indica un'asta più morbida; nel legno un numero più alto indica un'asta più rigida."
+  capitolo: "2.5"
+  fonti:
+    - id: "easton-tuning-guide"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "foc"
+  termine_it: "F.O.C. (Front of Center)"
+  termine_en: "Front of center"
+  definizione: "La percentuale che descrive quanto il punto di equilibrio della freccia completa è spostato in avanti rispetto alla sua metà geometrica."
+  capitolo: "2.3"
+  fonti:
+    - id: "easton-foc-faq"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "string-walking"
+  termine_it: "String walking"
+  termine_en: "String walking"
+  definizione: "Tecnica di mira dell'arco nudo in cui le dita agganciano la corda più in basso rispetto alla cocca per accorciare la distanza di tiro."
+  capitolo: "5.2"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "paradosso-dell-arciere"
+  termine_it: "Paradosso dell'arciere"
+  termine_en: "Archer's paradox"
+  definizione: "Il fenomeno dinamico per cui la freccia, spinta da dietro al rilascio, si incurva lateralmente aggirando l'impugnatura prima di raddrizzarsi verso il bersaglio."
+  capitolo: "2.5"
+  fonti:
+    - id: "fitarco-wikiarco"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "stacking"
+  termine_it: "Stacking"
+  termine_en: "Stacking"
+  definizione: "L'impennata improvvisa dello sforzo di trazione a fine corsa quando un arco è troppo corto per l'allungo dell'arciere."
+  capitolo: "10.1"
+  fonti:
+    - id: "improve-archery-stacking"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "distintivi-progressione"
+  termine_it: "Distintivi di tiro FITA"
+  termine_en: "Arrow award badges"
+  definizione: "Distintivi di merito tecnico (dalla piuma rossa alla freccia d'oro) attribuiti all'arciere principiante al raggiungimento di punteggi prefissati."
+  capitolo: "F.4"
+  fonti:
+    - id: "manuale-fita-principiante"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

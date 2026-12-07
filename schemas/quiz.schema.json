@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema Quiz",
+  "type": "object",
+  "required": ["regola_pareggio", "frase_conclusiva", "domande", "profili_risultato", "meta"],
+  "properties": {
+    "regola_pareggio": { "type": "string" },
+    "frase_conclusiva": { "type": "string" },
+    "domande": { "type": "array" },
+    "profili_risultato": { "type": "object" },
+    "meta": {
+      "type": "object",
+      "required": ["fonti", "verificato", "etichetta", "capitolo"]
+    }
+  }
+}

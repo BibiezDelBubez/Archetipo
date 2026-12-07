@@ -1,0 +1,11 @@
+# Tutti i file di testo in UTF-8 con fine riga LF, anche su Windows
+* text=auto eol=lf
+
+# File binari
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+*.pdf binary

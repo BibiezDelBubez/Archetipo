@@ -1,0 +1,100 @@
+- id: "div-olimpico"
+  nome: "Arco olimpico"
+  nome_en: "Recurve / Olympic"
+  in_una_riga: "Il ricurvo take-down moderno con mirino, stabilizzatori e clicker: la divisione delle Olimpiadi."
+  arco_tipo: "Ricurvo take-down (riser metallo o carbonio)"
+  mirino: true
+  stabilizzatori: true
+  clicker: true
+  rest_bottoncino: true
+  rilascio: "Dita protette da patella (o guanto)"
+  sgancio_meccanico: false
+  string_walking: false
+  frecce_ammesse: "Qualsiasi materiale (alluminio, carbonio, alluminio-carbonio), alette o piume"
+  limiti_specifici: "Un solo punto di mira senza lenti ingranditrici; diametro asta max 9,3 mm, punta max 9,4 mm."
+  capitolo: "5.2"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "div-arco-nudo"
+  nome: "Arco nudo"
+  nome_en: "Barebow"
+  in_una_riga: "Lo stesso ricurvo dell'olimpico ma spogliato di mirino, stabilizzatori e clicker."
+  arco_tipo: "Ricurvo take-down o monopezzo"
+  mirino: false
+  stabilizzatori: false
+  clicker: false
+  rest_bottoncino: true
+  rilascio: "Dita (ammessi string walking e face walking)"
+  sgancio_meccanico: false
+  string_walking: true
+  frecce_ammesse: "Qualsiasi materiale (alluminio, carbonio, legno), alette o piume"
+  prova_anello_cm: 12.2
+  limiti_specifici: "L'arco senza corda con tutti gli accessori montati deve passare in un anello di 12,2 cm di diametro; vietati indicatori di allungo."
+  capitolo: "5.2"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "div-compound"
+  nome: "Compound"
+  nome_en: "Compound"
+  in_una_riga: "L'arco a carrucole con let-off, mirino con lente ingranditrice, livella e sgancio meccanico."
+  arco_tipo: "Compound con carrucole (cam)"
+  mirino: true
+  stabilizzatori: true
+  clicker: true
+  rest_bottoncino: true
+  rilascio: "Sgancio meccanico (o dita)"
+  sgancio_meccanico: true
+  string_walking: false
+  frecce_ammesse: "Qualsiasi materiale, solitamente carbonio o alluminio-carbonio con alette in plastica"
+  limiti_specifici: "Libbraggio massimo assoluto 60 libbre di picco; consentita lente (scope), diottra nella corda (peep sight) e livella a bolla."
+  capitolo: "5.2"
+  fonti:
+    - id: "fitarco-rtt-libro4-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "div-longbow"
+  nome: "Longbow"
+  nome_en: "Longbow"
+  in_una_riga: "L'arco dritto a profilo a D lungo almeno 150 cm: ammette solo frecce di legno con piume naturali."
+  arco_tipo: "Longbow o flatbow dritto (lunghezza minima 150 cm)"
+  mirino: false
+  stabilizzatori: false
+  clicker: false
+  rest_bottoncino: false
+  rilascio: "Dita con ancoraggio fisso (presa mediterranea o 3 dita sotto)"
+  sgancio_meccanico: false
+  string_walking: false
+  frecce_ammesse: "SOLO aste di legno con penne naturali"
+  limiti_specifici: "La corda tocca solo i puntali; vietati pesi, accessori, mirini, clicker, string walking e frecce in carbonio/alluminio."
+  capitolo: "5.2"
+  fonti:
+    - id: "fitarco-rtt-libro4-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "div-istintivo"
+  nome: "Arco istintivo (tradizionale)"
+  nome_en: "Traditional / Instinctive"
+  in_una_riga: "Arco tradizionale con riser in legno e nessun accessorio regolabile; tira da vicino alla cocca."
+  arco_tipo: "Ricurvo o dritto con riser di legno (laminato o massello)"
+  mirino: false
+  stabilizzatori: false
+  clicker: false
+  rest_bottoncino: false
+  rilascio: "Dita (indice a max 3 mm dalla cocca o 3 dita sotto fisse)"
+  sgancio_meccanico: false
+  string_walking: false
+  frecce_ammesse: "Qualsiasi materiale (legno, alluminio, carbonio), penne naturali o alette"
+  limiti_specifici: "Riser obbligatoriamente in legno; vietati rest regolabili (ammesso solo appoggio fisso o feltro su mensola); vietato string walking."
+  capitolo: "5.2"
+  fonti:
+    - id: "fitarco-rtt-libro4-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

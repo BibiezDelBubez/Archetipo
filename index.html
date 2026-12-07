@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; base-uri 'self'; form-action 'self';">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Archetipo: web app didattica in italiano per principianti del tiro con l'arco. Guida a tipi di arco, discipline, matrice di ammissibilità e calcolatori balistici.">
+  <meta name="theme-color" content="#1e293b">
+  
+  <title>Archetipo - Guida per Principianti del Tiro con l'Arco</title>
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./src/styles/variabili.css">
+  <link rel="stylesheet" href="./src/styles/base.css">
+  <link rel="stylesheet" href="./src/styles/componenti.css">
+</head>
+<body>
+  <div id="app-container">
+    <!-- Barra di navigazione: la compone il codice da contenuti/pagine.yaml e contenuti/interfaccia.yaml -->
+    <header class="barra-nav" id="app-testa" role="banner"></header>
+
+    <!-- Contenitore principale per le viste -->
+    <main id="vista-contenitore" class="contenitore-principale" role="main" tabindex="-1">
+      <!-- Il contenuto delle viste viene iniettato qui dal controllore -->
+    </main>
+
+    <!-- Container per i dialoghi modali delle fonti -->
+    <div id="modal-container"></div>
+
+    <!-- Piede di pagina: lo compone il codice da contenuti/interfaccia.yaml -->
+    <footer class="pie-pagina" id="app-piede" role="contentinfo"></footer>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema frecce-regole-gara",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "diametro_massimo_asta_mm",
+      "diametro_massimo_punta_mm",
+      "marcatura_obbligatoria",
+      "uniformita_volee",
+      "divieto_luci",
+      "divieto_caccia",
+      "capitolo",
+      "fonti",
+      "verificato",
+      "etichetta"
+    ]
+  }
+}

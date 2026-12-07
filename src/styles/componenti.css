@@ -1,0 +1,468 @@
+/* ==========================================================================
+   COMPONENTI ARCHETIPO (Regola 3.3 e Regola 3.6 di AGENTS.md)
+   Tutte le misure e colori usano variabili CSS da variabili.css
+   ========================================================================== */
+
+/* 1. Pulsanti generici */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spazio-2);
+  padding: var(--spazio-2) var(--spazio-4);
+  font-size: var(--testo-base);
+  font-weight: var(--peso-medio);
+  border-radius: var(--raggio-md);
+  border: var(--bordo-sottile) solid transparent;
+  cursor: pointer;
+  transition: all var(--transizione-rapida);
+  text-decoration: none;
+}
+
+.btn:hover {
+  text-decoration: none;
+}
+
+.btn-primario {
+  background-color: var(--colore-blu);
+  color: var(--colore-testo-inverso);
+}
+
+.btn-primario:hover {
+  background-color: var(--colore-blu-scuro);
+  color: var(--colore-testo-inverso);
+}
+
+.btn-secondario {
+  background-color: var(--colore-sfondo-mutato);
+  color: var(--colore-testo);
+  border-color: var(--colore-bordo);
+}
+
+.btn-secondario:hover {
+  background-color: var(--colore-sfondo-evidenza);
+  color: var(--colore-testo);
+}
+
+.btn-successo {
+  background-color: var(--colore-bosco);
+  color: var(--colore-testo-inverso);
+}
+
+.btn-successo:hover {
+  background-color: var(--colore-bosco-scuro);
+  color: var(--colore-testo-inverso);
+}
+
+.btn-blocco {
+  display: flex;
+  width: 100%;
+}
+
+.btn-sm {
+  padding: var(--spazio-1) var(--spazio-2);
+  font-size: var(--testo-sm);
+}
+
+/* 2. Scheda riusabile (Regola 3.3) */
+.scheda {
+  background-color: var(--colore-sfondo-superficie);
+  border: var(--bordo-sottile) solid var(--colore-bordo);
+  border-radius: var(--raggio-lg);
+  padding: var(--spazio-4);
+  box-shadow: var(--ombra-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-3);
+  transition: transform var(--transizione-rapida), box-shadow var(--transizione-rapida);
+}
+
+.scheda:hover {
+  box-shadow: var(--ombra-md);
+}
+
+.scheda-intestazione {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spazio-2);
+}
+
+.scheda-titolo {
+  font-size: var(--testo-lg);
+  font-weight: var(--peso-grassetto);
+  margin-bottom: var(--spazio-1);
+}
+
+.scheda-sottotitolo {
+  font-size: var(--testo-sm);
+  color: var(--colore-testo-mutato);
+  font-style: italic;
+}
+
+.scheda-riga-rapida {
+  background-color: var(--colore-sfondo-mutato);
+  border-left: var(--bordo-medio) solid var(--colore-blu);
+  padding: var(--spazio-2) var(--spazio-3);
+  border-radius: var(--raggio-sm);
+  font-size: var(--testo-sm);
+  font-weight: var(--peso-medio);
+}
+
+.scheda-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-2);
+  font-size: var(--testo-sm);
+  color: var(--colore-testo);
+}
+
+.scheda-dettaglio-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-1);
+  border-top: var(--bordo-sottile) solid var(--colore-bordo-leggero);
+  padding-top: var(--spazio-2);
+}
+
+.scheda-etichetta {
+  font-weight: var(--peso-semigrassetto);
+  color: var(--colore-testo-mutato);
+}
+
+/* 3. Etichette di attendibilità (Regola 6.3) */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spazio-1);
+  padding: var(--spazio-1) var(--spazio-2);
+  font-size: var(--testo-xs);
+  font-weight: var(--peso-semigrassetto);
+  border-radius: var(--raggio-pieno);
+  border: var(--bordo-sottile) solid transparent;
+  white-space: nowrap;
+}
+
+.badge-ufficiale {
+  background-color: var(--badge-ufficiale-bg);
+  color: var(--badge-ufficiale-testo);
+  border-color: var(--badge-ufficiale-bordo);
+}
+
+.badge-pratica {
+  background-color: var(--badge-pratica-bg);
+  color: var(--badge-pratica-testo);
+  border-color: var(--badge-pratica-bordo);
+}
+
+.badge-calcolo {
+  background-color: var(--badge-calcolo-bg);
+  color: var(--badge-calcolo-testo);
+  border-color: var(--badge-calcolo-bordo);
+}
+
+.badge-da-verificare {
+  background-color: var(--badge-da-verificare-bg);
+  color: var(--badge-da-verificare-testo);
+  border-color: var(--badge-da-verificare-bordo);
+}
+
+/* 4. Pulsante Fonte e Modal Fonte */
+.btn-fonte {
+  background: none;
+  border: none;
+  padding: var(--spazio-1) var(--spazio-2);
+  font-size: var(--testo-xs);
+  color: var(--colore-blu);
+  cursor: pointer;
+  border-radius: var(--raggio-sm);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spazio-1);
+  text-decoration: underline;
+}
+
+.btn-fonte:hover {
+  background-color: var(--colore-sfondo-mutato);
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: var(--z-indice-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spazio-4);
+}
+
+.modal-dialog {
+  background-color: var(--colore-sfondo-superficie);
+  border: var(--bordo-sottile) solid var(--colore-bordo);
+  border-radius: var(--raggio-lg);
+  max-width: var(--larghezza-massima-lettura);
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: var(--ombra-lg);
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  padding: var(--spazio-4);
+  border-bottom: var(--bordo-sottile) solid var(--colore-bordo);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-header h3 {
+  margin: 0;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: var(--testo-xl);
+  cursor: pointer;
+  color: var(--colore-testo-mutato);
+  padding: var(--spazio-1);
+  border-radius: var(--raggio-sm);
+}
+
+.modal-body {
+  padding: var(--spazio-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-3);
+}
+
+/* 5. Avviso riusabile (Regola 3.3) */
+.avviso {
+  border-left: var(--bordo-spesso) solid var(--colore-ambra);
+  background-color: var(--colore-ambra-sfondo);
+  padding: var(--spazio-3) var(--spazio-4);
+  border-radius: var(--raggio-md);
+  margin-bottom: var(--spazio-4);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spazio-3);
+  font-size: var(--testo-sm);
+}
+
+.avviso-sicurezza {
+  border-color: var(--colore-rosso);
+  background-color: var(--colore-rosso-sfondo);
+}
+
+.avviso-info {
+  border-color: var(--colore-blu);
+  background-color: var(--colore-blu-sfondo);
+}
+
+.avviso-icona {
+  font-size: var(--testo-lg);
+  line-height: 1;
+}
+
+.avviso-contenuto strong {
+  display: block;
+  font-size: var(--testo-base);
+  margin-bottom: var(--spazio-1);
+}
+
+/* 6. Tabelle dati riusabili (Regola 3.2 e 3.3) */
+.tabella-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-bottom: var(--spazio-4);
+  border: var(--bordo-sottile) solid var(--colore-bordo);
+  border-radius: var(--raggio-md);
+  background-color: var(--colore-sfondo-superficie);
+}
+
+.tabella {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--testo-sm);
+}
+
+.tabella th {
+  background-color: var(--colore-sfondo-mutato);
+  color: var(--colore-testo);
+  font-weight: var(--peso-grassetto);
+  padding: var(--spazio-3) var(--spazio-4);
+  border-bottom: var(--bordo-medio) solid var(--colore-bordo);
+  white-space: nowrap;
+}
+
+.tabella td {
+  padding: var(--spazio-3) var(--spazio-4);
+  border-bottom: var(--bordo-sottile) solid var(--colore-bordo-leggero);
+  vertical-align: middle;
+}
+
+.tabella tr:last-child td {
+  border-bottom: none;
+}
+
+.tabella tr:hover td {
+  background-color: var(--colore-sfondo-mutato);
+}
+
+/* 7. Flusso a passi / Decision Tree (Regola 3.4) */
+.flusso-box {
+  background-color: var(--colore-sfondo-superficie);
+  border: var(--bordo-sottile) solid var(--colore-bordo);
+  border-radius: var(--raggio-lg);
+  padding: var(--spazio-6);
+  box-shadow: var(--ombra-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-4);
+}
+
+.flusso-passo-numero {
+  font-size: var(--testo-xs);
+  font-weight: var(--peso-grassetto);
+  text-transform: uppercase;
+  color: var(--colore-blu);
+  letter-spacing: 0.05em;
+}
+
+.flusso-domanda {
+  font-size: var(--testo-xl);
+  font-weight: var(--peso-grassetto);
+}
+
+.flusso-opzioni {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-3);
+  margin-top: var(--spazio-2);
+}
+
+.flusso-btn-opzione {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spazio-1);
+  padding: var(--spazio-4);
+  border: var(--bordo-medio) solid var(--colore-bordo);
+  border-radius: var(--raggio-md);
+  background-color: var(--colore-sfondo-superficie);
+  cursor: pointer;
+  text-align: left;
+  transition: all var(--transizione-rapida);
+}
+
+.flusso-btn-opzione:hover {
+  border-color: var(--colore-blu);
+  background-color: var(--colore-blu-sfondo);
+  transform: translateY(-2px);
+}
+
+.flusso-btn-testo {
+  font-size: var(--testo-md);
+  font-weight: var(--peso-semigrassetto);
+  color: var(--colore-testo);
+}
+
+.flusso-btn-desc {
+  font-size: var(--testo-sm);
+  color: var(--colore-testo-mutato);
+}
+
+.flusso-risultato {
+  background-color: var(--colore-bosco-sfondo);
+  border: var(--bordo-medio) solid var(--colore-bosco);
+  border-radius: var(--raggio-lg);
+  padding: var(--spazio-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-4);
+}
+
+/* 8. Campo di misura con unità (Regola 3.3 e 5.6) */
+.campo-misura {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-1);
+  margin-bottom: var(--spazio-3);
+}
+
+.campo-etichetta {
+  font-size: var(--testo-sm);
+  font-weight: var(--peso-semigrassetto);
+  color: var(--colore-testo);
+}
+
+.campo-gruppo-input {
+  display: flex;
+  align-items: center;
+  border: var(--bordo-sottile) solid var(--colore-bordo);
+  border-radius: var(--raggio-md);
+  background-color: var(--colore-sfondo-superficie);
+  overflow: hidden;
+}
+
+.campo-gruppo-input:focus-within {
+  border-color: var(--colore-blu);
+  outline: var(--bordo-medio) solid var(--colore-blu-chiaro);
+}
+
+.campo-input {
+  flex: 1;
+  padding: var(--spazio-2) var(--spazio-3);
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--colore-testo);
+  font-size: var(--testo-base);
+}
+
+.campo-unita {
+  padding: var(--spazio-2) var(--spazio-3);
+  background-color: var(--colore-sfondo-mutato);
+  color: var(--colore-testo-mutato);
+  font-size: var(--testo-sm);
+  font-weight: var(--peso-semigrassetto);
+  border-left: var(--bordo-sottile) solid var(--colore-bordo);
+}
+
+.campo-errore {
+  font-size: var(--testo-xs);
+  color: var(--colore-rosso);
+}
+
+.campo-aiuto {
+  font-size: var(--testo-xs);
+  color: var(--colore-testo-mutato);
+}
+
+/* 9. Layout a griglia per schede */
+.griglia-schede {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spazio-4);
+  margin-top: var(--spazio-4);
+  margin-bottom: var(--spazio-6);
+}
+
+.griglia-due-colonne {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spazio-4);
+}
+
+@media (min-width: 768px) {
+  .griglia-due-colonne {
+    grid-template-columns: 1fr 1fr;
+  }
+}

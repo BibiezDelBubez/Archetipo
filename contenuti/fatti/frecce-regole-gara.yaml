@@ -1,0 +1,12 @@
+- id: "frecce-regole-gara"
+  diametro_massimo_asta_mm: 9.3
+  diametro_massimo_punta_mm: 9.4
+  marcatura_obbligatoria: "Ogni freccia deve essere contrassegnata con nome o sigla dell'arciere sull'asta."
+  uniformita_volee: "Frecce identiche per modello, lunghezza, impennaggio, cocche e colori in ogni volée."
+  divieto_luci: "Vietate cocche luminose o dispositivi elettronici."
+  divieto_caccia: "Vietate punte da caccia (broadhead) con lame taglienti."
+  capitolo: "11.4"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

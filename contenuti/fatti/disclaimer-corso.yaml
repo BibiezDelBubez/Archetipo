@@ -1,0 +1,8 @@
+- id: "disclaimer-corso"
+  titolo: "Avviso fondamentale di sicurezza"
+  testo: "Questa web app ha carattere unicamente didattico ed informativo. Non sostituisce in alcun caso il corso base con istruttori qualificati e non consiglia mai di tirare da soli prima di aver frequentato una scuola di tiro riconosciuta."
+  capitolo: "7.1"
+  fonti:
+    - id: "fitarco-discipline"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

@@ -1,0 +1,54 @@
+# Testi della pagina Percorso (misure del corpo e scheda riassuntiva).
+corpo:
+  titolo: "📏 Il tuo corpo"
+  occhio:
+    predefinito: "destro"
+    etichetta: "Occhio dominante (Test del triangolo):"
+    aiuto: "Forma un piccolo triangolo con le mani, inquadra un oggetto lontano con entrambi gli occhi aperti, poi chiudi un occhio alla volta: l'occhio con cui l'oggetto NON si sposta è il tuo occhio dominante."
+    destro: "Occhio Destro (Arco per destri RH: tieni l'arco con la sinistra, corda con la destra)"
+    sinistro: "Occhio Sinistro (Arco per mancini LH: tieni l'arco con la destra, corda con la sinistra)"
+  apertura:
+    etichetta: "1. Misura la tua apertura delle braccia (da polpastrello a polpastrello):"
+    unita: "cm"
+    segnaposto: "es. 178"
+    predefinito: "178"
+    aiuto: "Mettiti con la schiena al muro, allarga le braccia a croce e chiedi a qualcuno di misurare la distanza tra i polpastrelli medi."
+  libbraggio:
+    etichetta: "Libbraggio iniziale consigliato (da 20 a 26 lb):"
+    avviso: "⚠️ Non iniziare mai con libbraggi elevati: causano difetti tecnici e tendiniti."
+    predefinito: "22"
+    opzioni:
+      - { valore: "18", testo: "18 lb (ragazzi o costituzione leggera)" }
+      - { valore: "20", testo: "20 lb (molto leggero per iniziare senza fatica)" }
+      - { valore: "22", testo: "22 lb (consigliato per la maggior parte dei principianti)" }
+      - { valore: "24", testo: "24 lb (adulti con buona base fisica)" }
+      - { valore: "26", testo: "26 lb (massimo consigliato per la prima attrezzatura)" }
+scheda:
+  titolo: "La tua scheda riassuntiva"
+  badge: "Scheda Personale"
+  allineamento:
+    etichetta: "Allineamento Arco:"
+    destro: "Destro (RH) - Arco mano SX, corda mano DX"
+    sinistro: "Mancino (LH) - Arco mano DX, corda mano SX"
+  allungo:
+    etichetta: "Allungo stimato:"
+    valore: "{{$valore}}\""
+  lunghezza_arco:
+    etichetta: "Lunghezza arco consigliata:"
+    valore: "{{$pollici}}\" ({{$intervallo}})"
+  libbraggio:
+    etichetta: "Libbraggio flettenti iniziale:"
+    valore: "{{$libbre}} libbre (#) @28\""
+  lunghezza_frecce:
+    etichetta: "Lunghezza consigliata frecce:"
+    valore: "{{$valore}}\" (allungo + 1\" per sicurezza)"
+  protezioni:
+    etichetta: "Protezioni obbligatorie da prendere subito:"
+    voci:
+      - "1. Parabraccio (evita lividi)"
+      - "2. Patella o guantino da tiro a tre dita (protegge i nervi)"
+      - "3. Dragona per l'arco"
+      - "4. Paraseno (per vestiti aderenti e sicurezza)"
+  salva: "💾 Salva nel mio Quaderno"
+  stampa: "🖨️ Stampa / Salva in PDF"
+  copia: "📋 Copia riassunto negli appunti"

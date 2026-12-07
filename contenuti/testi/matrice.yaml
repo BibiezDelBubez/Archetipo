@@ -1,0 +1,23 @@
+# Testi della pagina Matrice (filtro "Ho questo arco" e tabella). I dati sono in contenuti/fatti/matrice.yaml.
+filtro:
+  titolo: "🎯 Ho questo arco: cosa posso fare?"
+  descrizione: "Seleziona l'arco che possiedi o che intendi acquistare per scoprire subito in quali divisioni e discipline sei ammesso e con quali regole:"
+  etichetta: "Filtra per arco:"
+  segnaposto: "-- Seleziona un tipo di arco --"
+  risultato: "Risultato per:"
+  divisione: "Divisione:"
+  ammesso_in: "✅"
+  distanza: "Distanza:"
+  bersaglio: "Bersaglio:"
+  picchetto: "Picchetto:"
+  non_ammesso_in: "🚫 Non ammesso in:"
+tabella:
+  didascalia: "Matrice Disciplina x Divisione (Regolamenti FITArco e FIARC)"
+  colonne:
+    divisione: "Divisione"
+    disciplina: "Disciplina"
+    ammissibilita: "Ammissibilità"
+    distanza: "Distanza & Bersaglio"
+    note: "Regole e Note chiave"
+  ammesso: "✅ Ammesso"
+  non_ammesso: "❌ Non ammesso"

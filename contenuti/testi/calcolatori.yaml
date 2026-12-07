@@ -1,0 +1,113 @@
+# Le schede dei calcolatori: testi, campi, valori iniziali e forma del risultato.
+# `calcolo` è il nome del calcolo in src/model/calcolatori.js (la formula resta nel codice, i testi sono qui).
+# Campo: id (id HTML) · stato (nome del valore nello stato) · predefinito · tipo: misura | scelta · errore (mostra l'errore sotto il campo)
+# Risultato: formato con {{$valori}} calcolati; a_capo: il risultato va sotto l'etichetta.
+schede:
+  - id: allungo-amo
+    calcolo: allungo-amo
+    titolo: "1. Allungo AMO da Misura FITArco"
+    badge: { tipo: calcolo, testo: "🧮 +1,75\"" }
+    descrizione: "La misura federale FITArco è presa dal punto d'incocco al punto di perno del riser. Lo standard internazionale AMO aggiunge 1,75 pollici (fino al filo esterno del riser)."
+    campi:
+      - { id: calc-fitarco-input, stato: fitarcoInput, predefinito: "26,25", tipo: misura, etichetta: "Misura allungo FITArco:", unita: "\" (pollici)", segnaposto: "es. 26,25", errore: true }
+    risultato: { etichetta: "Allungo AMO risultante:", formato: "{{$allungo}}\"", colore: blu }
+
+  - id: allungo-braccia
+    calcolo: allungo-braccia
+    titolo: "2. Stima Allungo da Apertura Braccia"
+    badge: { tipo: pratica, testo: "🧭 Apertura / 2,5" }
+    descrizione: "Formula classica per principianti: apertura delle braccia a croce in cm divisa per 2,5, convertita in pollici."
+    campi:
+      - { id: calc-braccia-input, stato: bracciaInput, predefinito: "178", tipo: misura, etichetta: "Apertura braccia a croce:", unita: cm, segnaposto: "es. 178", errore: true }
+    risultato: { etichetta: "Allungo stimato:", formato: "{{$pollici}}\" ({{$cm}} cm)", colore: blu }
+
+  - id: lunghezza-arco
+    calcolo: lunghezza-arco
+    titolo: "3. Lunghezza Arco Consigliata"
+    badge: { tipo: calcolo, testo: "🧮 Allungo + 40\"" }
+    descrizione: "Determina la misura ideale dell'arco ricurvo per evitare angoli di corda troppo acuti sulle dita (finger pinch)."
+    campi:
+      - { id: calc-allungo-lunghezza-input, stato: allungoPerLunghezzaInput, predefinito: "28", tipo: misura, etichetta: "Tuo allungo AMO:", unita: "\" (pollici)", segnaposto: "es. 28", errore: true }
+    risultato: { etichetta: "Lunghezza consigliata:", formato: "{{$pollici}}\" (intervallo ideale: {{$intervallo}})", colore: blu }
+
+  - id: riser-flettenti
+    calcolo: riser-flettenti
+    titolo: "4. Combinazione Riser + Flettenti"
+    badge: { tipo: ufficiale, testo: "✅ Standard ILF" }
+    descrizione: "Calcola la lunghezza totale dell'arco combinando la misura del riser (23\", 25\", 27\") e dei flettenti (Short, Medium, Long)."
+    campi_affiancati:
+      - id: select-calc-riser
+        stato: riserMisura
+        predefinito: "25"
+        tipo: scelta
+        etichetta: "Riser:"
+        opzioni:
+          - { valore: "23", testo: "23 pollici (riser corto)" }
+          - { valore: "25", testo: "25 pollici (riser standard)" }
+          - { valore: "27", testo: "27 pollici (riser lungo)" }
+      - id: select-calc-flettenti
+        stato: flettentiMisura
+        predefinito: "M"
+        tipo: scelta
+        etichetta: "Flettenti:"
+        opzioni:
+          - { valore: "S", testo: "S (Short - Corti)" }
+          - { valore: "M", testo: "M (Medium - Medi)" }
+          - { valore: "L", testo: "L (Long - Lunghi)" }
+    risultato: { etichetta: "Arco totale finito:", formato: "{{$totale}}\"", colore: blu, errore_nel_risultato: true }
+
+  - id: libbraggio-effettivo
+    calcolo: libbraggio-effettivo
+    larga: true
+    bordo: blu
+    titolo: "5. Libbraggio Vero alle Dita (Caso Flettenti Usati / Riser Diverso)"
+    badge: { tipo: calcolo, testo: "🧮 ±2-3 lb/pollice" }
+    descrizione: "Se trovi flettenti usati (es. `25H 68 24#`) e li monti su un riser da 23\", oppure se il tuo allungo è diverso da 28\", ecco il peso reale che terrai tra le dita:"
+    colonne:
+      - - { id: calc-libbre-nominali, stato: libbreNominali, predefinito: "24", tipo: misura, etichetta: "Libbraggio nominale flettenti:", unita: "# (lb)", segnaposto: "es. 24" }
+        - { id: calc-riser-nominale, stato: riserNominale, predefinito: "25", tipo: misura, etichetta: "Riser di riferimento scritto sui flettenti (tipicamente 25\"):", unita: pollici, segnaposto: "25" }
+        - { id: calc-riser-reale, stato: riserReale, predefinito: "23", tipo: misura, etichetta: "Riser reale su cui li monti (es. 23\" o 25\"):", unita: pollici, segnaposto: "23" }
+      - - { id: calc-allungo-nominale, stato: allungoNominale, predefinito: "28", tipo: misura, etichetta: "Allungo nominale standard flettenti (standard 28\"):", unita: pollici, segnaposto: "28" }
+        - { id: calc-allungo-reale, stato: allungoReale, predefinito: "28", tipo: misura, etichetta: "Tuo allungo reale AMO:", unita: pollici, segnaposto: "es. 28 o 30" }
+    risultato: { etichetta: "Libbraggio effettivo stimato:", formato: "{{$intervallo}} lb (variazione carico flettenti: {{$variazione}} lb per il riser da {{$riser}}\")", colore: blu, a_capo: true, distanza: 4 }
+
+  - id: compound-tenuta
+    calcolo: compound-tenuta
+    titolo: "6. Compound: Sforzo di Tenuta (Let-Off)"
+    badge: { tipo: ufficiale, testo: "✅ Picco x (1 - LetOff%)" }
+    descrizione: "Calcola le libbre effettive che reggi alla massima trazione con le camme in blocco."
+    campi:
+      - { id: calc-compound-picco, stato: compoundPicco, predefinito: "70", tipo: misura, etichetta: "Libbraggio di picco:", unita: lb, segnaposto: "es. 70", errore: true }
+      - { id: calc-compound-letoff, stato: compoundLetOff, predefinito: "80", tipo: misura, etichetta: "Percentuale let-off delle camme:", unita: "%", segnaposto: "es. 80" }
+    risultato: { etichetta: "Peso di tenuta:", formato: "{{$tenuta}} lb (sforzo ridotto dell'{{$letoff}}%)", colore: bosco }
+
+  - id: compound-corretto
+    calcolo: compound-corretto
+    titolo: "Compound: Peso Corretto per Scelta Spine"
+    badge: { tipo: pratica, testo: "🧭 +3 lb ogni 25gr punta" }
+    descrizione: "Una punta pesante indebolisce la freccia: per calcolare la freccia giusta si aggiungono 3 lb ogni 25 grani sopra i 100 grani."
+    campi:
+      - { id: calc-compound-picco-corretto, stato: compoundPiccoCorretto, predefinito: "50", tipo: misura, etichetta: "Libbraggio di picco arco:", unita: lb, segnaposto: "es. 50", errore: true }
+      - { id: calc-compound-punta, stato: compoundPunta, predefinito: "125", tipo: misura, etichetta: "Peso punta freccia:", unita: grani, segnaposto: "es. 125" }
+    risultato: { etichetta: "Peso calcolo spine:", formato: "{{$corretto}} lb (correzione calcolo spine: {{$correzione}} lb)", colore: bosco }
+
+  - id: spine-legno
+    calcolo: spine-legno
+    larga: true
+    titolo: "7. Spine Consigliato per Frecce in Legno (Longbow / Ricurvo Tradizionale)"
+    badge: { tipo: pratica, testo: "🧭 Regola balistica classica" }
+    descrizione: "Le aste in legno (cedro, abete, pino) si classificano in gruppi di 5 libbre (es. 45-50#, 50-55#). Il calcolo corregge il libbraggio in base alla finestra dell'arco, alla lunghezza dell'asta e al peso della punta (base 28\" e 125 grani)."
+    colonne:
+      - - id: select-spine-arco
+          stato: spineTipoArco
+          predefinito: "longbow_moderno"
+          tipo: scelta
+          etichetta: "Tipo di arco:"
+          opzioni:
+            - { valore: longbow_moderno, testo: "Longbow moderno con finestra (+5/10 lb)" }
+            - { valore: ricurvo_tradizionale, testo: "Ricurvo tradizionale (+10/15 lb)" }
+            - { valore: selfbow_inglese, testo: "Selfbow / Longbow storico senza finestra (0/+5 lb)" }
+        - { id: calc-spine-libbre, stato: spineLibbre, predefinito: "40", tipo: misura, etichetta: "Libbraggio reale alle tue dita:", unita: lb, segnaposto: "es. 40 o 35" }
+      - - { id: calc-spine-lunghezza, stato: spineLunghezza, predefinito: "29", tipo: misura, etichetta: "Lunghezza asta freccia:", unita: pollici, segnaposto: "es. 28 o 29" }
+        - { id: calc-spine-punta, stato: spinePunta, predefinito: "125", tipo: misura, etichetta: "Peso punta in grani:", unita: grani, segnaposto: "es. 125" }
+    risultato: { etichetta: "Gruppo spine consigliato:", formato: "{{$intervallo}}# (peso corretto: {{$corretto}} lb)", colore: blu, a_capo: true, distanza: 3 }

@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema Frecce: materiali",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "nome",
+      "pregi",
+      "difetti",
+      "chi_lo_usa",
+      "capitolo",
+      "fonti",
+      "verificato",
+      "etichetta"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "nome": {
+        "type": "string"
+      },
+      "pregi": {
+        "type": "string"
+      },
+      "difetti": {
+        "type": "string"
+      },
+      "chi_lo_usa": {
+        "type": "string"
+      },
+      "capitolo": {
+        "type": "string"
+      },
+      "verificato": {
+        "type": "string",
+        "pattern": "^[0-9]{4}-[0-9]{2}$"
+      },
+      "etichetta": {
+        "$ref": "comune#/definitions/etichetta"
+      },
+      "fonti": {
+        "$ref": "comune#/definitions/fonti"
+      }
+    }
+  }
+}

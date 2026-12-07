@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema Discipline",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "nome",
+      "famiglia",
+      "federazione",
+      "in_una_riga",
+      "ambiente",
+      "stagione",
+      "bersaglio",
+      "punteggi",
+      "distanze_adulti",
+      "gara_tipo",
+      "divisioni_ammesse",
+      "esempio_gara_30s",
+      "note_trappole",
+      "capitolo",
+      "fonti",
+      "verificato",
+      "etichetta"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "nome": { "type": "string" },
+      "famiglia": { "type": "string" },
+      "federazione": { "type": "string" },
+      "in_una_riga": { "type": "string" },
+      "ambiente": { "type": "string" },
+      "stagione": { "type": "string" },
+      "bersaglio": { "type": "string" },
+      "punteggi": { "type": "string" },
+      "distanze_adulti": { "type": ["string", "object"] },
+      "gara_tipo": { "type": "string" },
+      "divisioni_ammesse": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "esempio_gara_30s": { "type": "string" },
+      "note_trappole": { "type": "string" },
+      "capitolo": { "type": "string" },
+      "fonti": { "$ref": "comune#/definitions/fonti" },
+      "verificato": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$" },
+      "etichetta": { "$ref": "comune#/definitions/etichetta" }
+    }
+  }
+}

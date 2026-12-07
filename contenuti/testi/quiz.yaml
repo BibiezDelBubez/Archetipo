@@ -1,0 +1,18 @@
+# Testi della pagina Quiz. Le domande e i profili sono in contenuti/flussi/quiz.yaml.
+titolo: "Che strada fa per me? (Il quiz)"
+descrizione: "Rispondi a {{conta:quiz}} brevi domande su carattere, tempo, preferenza di budget e strutture vicine per scoprire il tuo punto di partenza ideale."
+avanzamento: "Domanda {{$numero}} di {{$totale}}"
+completato: "{{$percentuale}}% completato"
+precedente: "← Domanda precedente"
+domanda_non_trovata: "Domanda del quiz non trovata."
+esito:
+  titolo: "🎯 Il tuo Profilo Arcieristico Ideale"
+  descrizione: "Ecco la strada più in sintonia con le tue inclinazioni, il tuo tempo e i tuoi obiettivi."
+  punteggio: "Punteggio: {{$punti}} pt"
+  perche: "Perché fa per te:"
+  primo_passo: "Passo successivo consigliato:"
+  pareggio_titolo: "Pareggio di punteggio!"
+  pareggio_predefinito: "Hai ottenuto lo stesso punteggio per due strade: entrambe sono ottime per te!"
+  nota: "Puoi iniziare con qualsiasi arco scuola in una società sportiva: il tuo stile personale si affinerà con le prime frecce e i consigli dell'istruttore."
+  ricomincia: "↺ Ricomincia il quiz"
+  vai_al_percorso: "Vai al percorso pratico (misure e arco) →"

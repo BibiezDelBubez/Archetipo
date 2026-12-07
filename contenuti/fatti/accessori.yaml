@@ -1,0 +1,246 @@
+- id: "parabraccio"
+  nome: "Parabraccio"
+  nome_en: "Arm guard"
+  categoria: "protezione"
+  in_una_riga: "Protegge l'interno dell'avambraccio dell'arco dai colpi della corda e tiene aderenti le maniche."
+  a_cosa_serve: "Evita lividi e abrasioni dolorose al rilascio; evita che le maniche larghe devino la corda; previene l'ansia da impatto."
+  per_chi: "Tutti, obbligatorio/caldamente consigliato per ogni principiante."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: true
+    longbow: true
+    istintivo: true
+  capitolo: "12.1"
+  fonti:
+    - id: "chiltern-archery-equipment"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "patella"
+  nome: "Patella"
+  nome_en: "Finger tab"
+  categoria: "protezione"
+  in_una_riga: "Linguetta in cuoio tra dita e corda con mensolina e separatore per rilascio costante nella targa."
+  a_cosa_serve: "Protegge i polpastrelli, garantisce una superficie liscia e omogenea di scivolamento della corda e offre riferimento osseo solido sotto la mandibola."
+  per_chi: "Tiro alla targa, arco olimpico e arco nudo (con o senza righe per string walking)."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: true
+    longbow: true
+    istintivo: true
+  capitolo: "12.1"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "guantino"
+  nome: "Guantino a tre dita"
+  nome_en: "Shooting glove"
+  categoria: "protezione"
+  in_una_riga: "Guanto in cuoio che protegge le punte di indice, medio e anulare, ideale per il tiro tradizionale."
+  a_cosa_serve: "Protegge le dita lasciando massima sensibilità e libertà motoria nel bosco senza dover togliere la protezione."
+  per_chi: "Tiro tradizionale, longbow, istintivo con ancoraggio alla guancia o all'angolo della bocca."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: false
+    longbow: true
+    istintivo: true
+  capitolo: "12.1"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "pettorina"
+  nome: "Pettorina (paraseno)"
+  nome_en: "Chest guard"
+  categoria: "protezione"
+  in_una_riga: "Protezione in rete o cuoio che tiene abiti e petto lontani dalla traiettoria della corda."
+  a_cosa_serve: "Evita che la corda sbatta contro vestiti larghi o contro il torace, alterando il volo della freccia o causando dolore."
+  per_chi: "Chiunque indossi abiti morbidi o abbia torace sporgente verso la linea della corda."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: true
+    longbow: true
+    istintivo: true
+  capitolo: "12.1"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "carichino"
+  nome: "Carichino (carica-archi)"
+  nome_en: "Bow stringer"
+  categoria: "accessorio-base"
+  in_una_riga: "Attrezzo a fune per montare e smontare la corda piegando i flettenti in sicurezza e senza svergolature."
+  a_cosa_serve: "Evita la torsione asimmetrica e rottura dei flettenti; scongiura incidenti gravi al volto da sfuggita della corda."
+  per_chi: "Tutti i possessori di ricurvo o longbow. Uso obbligatorio."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: false
+    longbow: true
+    istintivo: true
+  capitolo: "12.2"
+  fonti:
+    - id: "chiltern-archery-stringer"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "faretra"
+  nome: "Faretra"
+  nome_en: "Quiver"
+  categoria: "accessorio-base"
+  in_una_riga: "Contenitore per le frecce: da cintura (targa), da campagna (percorsi) o da terra."
+  a_cosa_serve: "Tiene le frecce ordinate, pronte all'uso e protette da urti."
+  per_chi: "Tutti gli arcieri."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: true
+    longbow: true
+    istintivo: true
+  capitolo: "12.2"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "appoggiarco"
+  nome: "Appoggiarco (cavalletto)"
+  nome_en: "Bow stand"
+  categoria: "accessorio-base"
+  in_una_riga: "Treppiede leggero per appoggiare l'arco in piedi quando non si tira, evitando terra e calpestamenti."
+  a_cosa_serve: "Mantiene l'arco pulito, sollevato dall'erba umida e protetto da urti accidentali."
+  per_chi: "Tutti gli arcieri sul campo di tiro."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: true
+    longbow: true
+    istintivo: true
+  capitolo: "12.2"
+  fonti:
+    - id: "chiltern-archery-equipment"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "mirino"
+  nome: "Mirino"
+  nome_en: "Sight"
+  categoria: "accessorio-divisione"
+  in_una_riga: "Asta graduata con pin di mira regolabile in alzo e deriva."
+  a_cosa_serve: "Permette di allineare l'arco con il centro del bersaglio correggendo la mira per ogni distanza."
+  per_chi: "Olimpico (senza lenti) e Compound (con lente)."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: false
+    compound: true
+    longbow: false
+    istintivo: false
+  capitolo: "12.3"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "stabilizzatori"
+  nome: "Stabilizzatori"
+  nome_en: "Stabilisers"
+  categoria: "accessorio-divisione"
+  in_una_riga: "Aste in carbonio con pesi che bilanciano l'arco, contrastano la torsione e smorzano le vibrazioni."
+  a_cosa_serve: "Aumentano l'inerzia dell'arco per stabilizzare la mira e farlo basculare naturalmente in avanti al rilascio."
+  per_chi: "Olimpico e Compound (vietati in arco nudo, longbow e istintivo)."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: false
+    compound: true
+    longbow: false
+    istintivo: false
+  capitolo: "12.3"
+  fonti:
+    - id: "archery-gb-stabilisers"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "clicker"
+  nome: "Clicker (segnalatore d'allungo)"
+  nome_en: "Clicker"
+  categoria: "accessorio-divisione"
+  in_una_riga: "Linguetta metallica elastica sul riser che scatta sonoramente quando la freccia raggiunge l'allungo esatto."
+  a_cosa_serve: "Garantisce che ogni freccia sia rilasciata con identica trazione e identica cessione di energia cinetica."
+  per_chi: "Olimpico e Compound (severamente vietato nell'arco nudo e tradizionali)."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: false
+    compound: true
+    longbow: false
+    istintivo: false
+  capitolo: "12.3"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "bottoncino"
+  nome: "Bottoncino elastico (plunger / Berger button)"
+  nome_en: "Plunger / Cushion plunger"
+  categoria: "accessorio-divisione"
+  in_una_riga: "Pistoncino a molla regolabile che ammortizza l'oscillazione orizzontale iniziale della freccia."
+  a_cosa_serve: "Corregge il volo della freccia che curva attorno all'arco (paradosso dell'arciere), regolando centro-corsa e tensione molla."
+  per_chi: "Olimpico e Arco nudo."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: true
+    longbow: false
+    istintivo: false
+  capitolo: "12.3"
+  fonti:
+    - id: "archery360-rests"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "pesi-riser"
+  nome: "Pesi per riser (arco nudo)"
+  nome_en: "Barebow weights"
+  categoria: "accessorio-divisione"
+  in_una_riga: "Pesi metallici montati direttamente sul riser per stabilizzare l'arco nudo nel rispetto dell'anello da 12,2 cm."
+  a_cosa_serve: "Abbassano il baricentro dell'arco nudo evitandone il ribaltamento all'indietro al rilascio senza usare stabilizzatori lunghi."
+  per_chi: "Arco nudo."
+  ammissibilita:
+    olimpico: true
+    arco_nudo: true
+    compound: true
+    longbow: false
+    istintivo: false
+  capitolo: "12.3"
+  fonti:
+    - id: "fitarco-rtt-libro3-2026"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "sgancio-meccanico"
+  nome: "Sgancio meccanico"
+  nome_en: "Release aid"
+  categoria: "accessorio-divisione"
+  in_una_riga: "Dispositivo a pinza con scatto meccanico (a indice, pollice o cerniera) che sostituisce le dita sulla corda."
+  a_cosa_serve: "Elimina la deviazione laterale delle dita conferendo una trazione e un rilascio istantaneo e perfetto."
+  per_chi: "Esclusivo della divisione Compound."
+  ammissibilita:
+    olimpico: false
+    arco_nudo: false
+    compound: true
+    longbow: false
+    istintivo: false
+  capitolo: "12.3"
+  fonti:
+    - id: "lancaster-release-aids"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

@@ -1,0 +1,167 @@
+:root {
+  /* Tipografia */
+  --font-principale: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas, monospace;
+  
+  --testo-xs: 0.75rem;     /* 12px */
+  --testo-sm: 0.875rem;    /* 14px */
+  --testo-base: 1rem;      /* 16px */
+  --testo-md: 1.125rem;    /* 18px */
+  --testo-lg: 1.25rem;     /* 20px */
+  --testo-xl: 1.5rem;      /* 24px */
+  --testo-2xl: 1.875rem;   /* 30px */
+  --testo-3xl: 2.25rem;    /* 36px */
+
+  --peso-normale: 400;
+  --peso-medio: 500;
+  --peso-semigrassetto: 600;
+  --peso-grassetto: 700;
+
+  --interlinea-stretta: 1.2;
+  --interlinea-normale: 1.5;
+  --interlinea-ampia: 1.7;
+
+  /* Spaziature */
+  --spazio-1: 0.25rem;   /* 4px */
+  --spazio-2: 0.5rem;    /* 8px */
+  --spazio-3: 0.75rem;   /* 12px */
+  --spazio-4: 1rem;      /* 16px */
+  --spazio-5: 1.25rem;   /* 20px */
+  --spazio-6: 1.5rem;    /* 24px */
+  --spazio-8: 2rem;      /* 32px */
+  --spazio-10: 2.5rem;   /* 40px */
+  --spazio-12: 3rem;     /* 48px */
+  --spazio-16: 4rem;     /* 64px */
+
+  /* Raggi degli angoli */
+  --raggio-sm: 0.25rem;   /* 4px */
+  --raggio-md: 0.5rem;    /* 8px */
+  --raggio-lg: 0.75rem;   /* 12px */
+  --raggio-xl: 1rem;      /* 16px */
+  --raggio-pieno: 9999px;
+
+  /* Spessori bordi */
+  --bordo-sottile: 1px;
+  --bordo-medio: 2px;
+  --bordo-spesso: 3px;
+
+  /* Colori tema chiaro (Default) */
+  --colore-sfondo: #f8fafc;
+  --colore-sfondo-superficie: #ffffff;
+  --colore-sfondo-mutato: #f1f5f9;
+  --colore-sfondo-evidenza: #e2e8f0;
+
+  --colore-testo: #0f172a;
+  --colore-testo-mutato: #475569;
+  --colore-testo-chiaro: #94a3b8;
+  --colore-testo-inverso: #ffffff;
+
+  --colore-bordo: #cbd5e1;
+  --colore-bordo-leggero: #e2e8f0;
+  --colore-bordo-forte: #94a3b8;
+
+  /* Palette Arciere (ispirata ai cerchi della targa e alla natura) */
+  --colore-oro: #eab308;
+  --colore-oro-scuro: #ca8a04;
+  --colore-oro-chiaro: #fef08a;
+  --colore-oro-sfondo: #fefce8;
+
+  --colore-rosso: #dc2626;
+  --colore-rosso-scuro: #b91c1c;
+  --colore-rosso-chiaro: #fecaca;
+  --colore-rosso-sfondo: #fef2f2;
+
+  --colore-blu: #2563eb;
+  --colore-blu-scuro: #1d4ed8;
+  --colore-blu-chiaro: #bfdbfe;
+  --colore-blu-sfondo: #eff6ff;
+
+  --colore-bosco: #15803d;
+  --colore-bosco-scuro: #166534;
+  --colore-bosco-chiaro: #bbf7d0;
+  --colore-bosco-sfondo: #f0fdf4;
+
+  --colore-ambra: #d97706;
+  --colore-ambra-chiaro: #fde68a;
+  --colore-ambra-sfondo: #fffbeb;
+
+  --colore-nero-bersaglio: #1e293b;
+  
+  /* Etichette di attendibilità (Regola 6.3) */
+  --badge-ufficiale-bg: #ecfdf5;
+  --badge-ufficiale-testo: #065f46;
+  --badge-ufficiale-bordo: #a7f3d0;
+
+  --badge-pratica-bg: #eff6ff;
+  --badge-pratica-testo: #1e40af;
+  --badge-pratica-bordo: #bfdbfe;
+
+  --badge-calcolo-bg: #faf5ff;
+  --badge-calcolo-testo: #6b21a8;
+  --badge-calcolo-bordo: #e9d5ff;
+
+  --badge-da-verificare-bg: #fffbeb;
+  --badge-da-verificare-testo: #92400e;
+  --badge-da-verificare-bordo: #fde68a;
+
+  /* Ombre */
+  --ombra-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --ombra-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --ombra-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+  /* Transizioni */
+  --transizione-rapida: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transizione-normale: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Dimensioni fisse e layout */
+  --larghezza-massima-contenuto: 1100px;
+  --larghezza-massima-lettura: 720px;
+  --altezza-barra-nav: 3.5rem;
+  --z-indice-nav: 50;
+  --z-indice-modal: 100;
+}
+
+/* Modalità scura automatica o preferita */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --colore-sfondo: #0f172a;
+    --colore-sfondo-superficie: #1e293b;
+    --colore-sfondo-mutato: #334155;
+    --colore-sfondo-evidenza: #475569;
+
+    --colore-testo: #f8fafc;
+    --colore-testo-mutato: #cbd5e1;
+    --colore-testo-chiaro: #64748b;
+    --colore-testo-inverso: #0f172a;
+
+    --colore-bordo: #334155;
+    --colore-bordo-leggero: #1e293b;
+    --colore-bordo-forte: #64748b;
+
+    --colore-oro-sfondo: #422006;
+    --colore-rosso-sfondo: #450a0a;
+    --colore-blu-sfondo: #172554;
+    --colore-bosco-sfondo: #052e16;
+    --colore-ambra-sfondo: #451a03;
+
+    --badge-ufficiale-bg: #064e3b;
+    --badge-ufficiale-testo: #a7f3d0;
+    --badge-ufficiale-bordo: #047857;
+
+    --badge-pratica-bg: #1e3a8a;
+    --badge-pratica-testo: #bfdbfe;
+    --badge-pratica-bordo: #1d4ed8;
+
+    --badge-calcolo-bg: #581c87;
+    --badge-calcolo-testo: #e9d5ff;
+    --badge-calcolo-bordo: #7e22ce;
+
+    --badge-da-verificare-bg: #78350f;
+    --badge-da-verificare-testo: #fef3c7;
+    --badge-da-verificare-bordo: #b45309;
+
+    --ombra-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --ombra-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+    --ombra-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+  }
+}

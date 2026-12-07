@@ -1,0 +1,19 @@
+# Il manuale privato dell'autore: NON deve MAI finire nel repository pubblico
+_privato/
+
+# Dipendenze e file generati
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+
+# File generati da `npm run build:data` e `npm run check`: non si scrivono a mano e non si salvano su git
+src/model/dati_bundle.js
+public/sw.js
+COSE-NON-TROVATE.md
+
+# File di sistema
+.DS_Store
+Thumbs.db
+desktop.ini

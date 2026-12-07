@@ -1,0 +1,271 @@
+- id: "fitarco-rtt-libro2-2026"
+  titolo: "FITArco – Regolamento Tecnico di Tiro, Libro 2 (in vigore dal 1° gennaio 2026)"
+  autore: "FITArco"
+  anno: 2026
+  url: "https://www.fitarco.it/documenti/carte-federali/regolamenti-tecnici-1/regolamento-tecnico-di-tiro-in-vigore-dal-1%C2%B0-settembre-2022/6885-libro-2-in-vigore-dal-1%C2%B0-gennaio-2026/file.html"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "fitarco-rtt-libro3-2026"
+  titolo: "FITArco – Regolamento Tecnico di Tiro, Libro 3 (in vigore dal 1° gennaio 2026)"
+  autore: "FITArco"
+  anno: 2026
+  url: "https://www.fitarco.it/documenti/carte-federali/regolamenti-tecnici-1/regolamento-tecnico-di-tiro-in-vigore-dal-1%C2%B0-settembre-2022/6785-libro-3-in-vigore-dal-1%C2%B0-gennaio-2026/file.html"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "fitarco-rtt-libro4-2026"
+  titolo: "FITArco – Regolamento Tecnico di Tiro, Libro 4 (in vigore dal 1° gennaio 2026)"
+  autore: "FITArco"
+  anno: 2026
+  url: "https://www.fitarco.it/documenti/carte-federali/regolamenti-tecnici-1/regolamento-tecnico-di-tiro-in-vigore-dal-1%C2%B0-settembre-2022/6766-libro-4-in-vigore-dal-1%C2%B0-gennaio-2026/file.html"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "fitarco-rtt-libro5-2025"
+  titolo: "FITArco – Regolamento Tecnico di Tiro, Libro 5 (aggiornato settembre 2025)"
+  autore: "FITArco"
+  anno: 2025
+  url: "https://fitarco-italia.org/cartefederali/libro5RTT2022luglio2022agg18sett2025.pdf"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "fitarco-discipline"
+  titolo: "FITArco – Le discipline arcieristiche"
+  autore: "FITArco"
+  anno: 2026
+  url: "https://www.fitarco.it/il-tiro-con-l-arco/le-discipline-arcieristiche.html"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "fitarco-circolare-10-2022"
+  titolo: "FITArco – Circolare 10/2022: Longbow e istintivo nella divisione arco nudo"
+  autore: "FITArco"
+  anno: 2022
+  url: "https://www.fitarco.it"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "fitarco-circolare-65-2025"
+  titolo: "FITArco – Circolare 65/2025: Squadre 3D, picchetti e divisione istintivo"
+  autore: "FITArco"
+  anno: 2025
+  url: "https://fitarco-italia.org/circolari/202565RTTSq3DIstintivoHFVarie_def.pdf"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "fitarco-circolare-38-2026"
+  titolo: "FITArco – Circolare 38/2026: Affiliazione e tesseramento anno sportivo 2027"
+  autore: "FITArco"
+  anno: 2026
+  url: "https://www.fitarco.it/federazione/documenti/circolari-federali/7030-circolare-n-38-del-3-settembre-2026-procedure-di-affiliazione-e-tesseramento,-anno-sportivo-2027/file.html"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "fitarco-wikiarco"
+  titolo: "FITArco – WikiArco: glossario e definizioni tecniche"
+  autore: "FITArco"
+  anno: 2024
+  url: "https://fitarco-italia.org/wikiarco/wikiarco.pdf"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "world-archery-rulebook"
+  titolo: "World Archery – Rulebook (Libri 1-5)"
+  autore: "World Archery"
+  anno: 2026
+  url: "https://www.worldarchery.sport"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "world-archery-recurve-101"
+  titolo: "World Archery – Archery 101: How to buy your 1st recurve bow"
+  autore: "World Archery"
+  anno: 2024
+  url: "https://www.worldarchery.sport/news/147465/archery-101-how-buy-your-1st-recurve-bow"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "world-archery-recurve-sheet"
+  titolo: "World Archery – The Recurve Bow (Information Sheet)"
+  autore: "World Archery"
+  anno: 2023
+  url: "https://extranet.worldarchery.sport/documents/index.php/Media/Information_Sheets/002_The_Recurve_Bow.pdf"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "easton-tuning-guide"
+  titolo: "Easton Archery – Arrow Tuning and Maintenance Guide"
+  autore: "Easton Technical Products"
+  anno: 2023
+  url: "https://eastonarchery.com/wp-content/uploads/2019/08/TuningGuideEaston.pdf"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "easton-shaft-selector"
+  titolo: "Easton Archery – Target Arrow Selection Chart & Shaft Selector"
+  autore: "Easton Technical Products"
+  anno: 2024
+  url: "https://eastonarchery.com/shaft-selector/"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "easton-foc-faq"
+  titolo: "Easton Archery – FAQs about Arrow F.O.C. (Front of Center)"
+  autore: "Easton Technical Products"
+  anno: 2022
+  url: "https://eastonarchery.com/2022/03/faqs-about-arrow-f-o-c-front-of-center/"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "easton-safety-warning"
+  titolo: "Easton Archery – Warnings About Usage (ispezione e sicurezza frecce)"
+  autore: "Easton Technical Products"
+  anno: 2024
+  url: "https://eastonarchery.com/warning-use/"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "lancaster-recurve-size"
+  titolo: "Lancaster Archery – What size recurve bow is right for me?"
+  autore: "Lancaster Archery Supply"
+  anno: 2023
+  url: "https://lancasterarchery.com/blogs/guides-and-information/what-size-recurve-bow-is-right-for-me"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "lancaster-draw-weight"
+  titolo: "Lancaster Archery – Olympic archery explained: draw weight"
+  autore: "Lancaster Archery Supply"
+  anno: 2023
+  url: "https://lancasterarchery.com/blogs/guides-and-information/olympic-archery-explained-draw-weight"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "lancaster-draw-weight-adjust"
+  titolo: "Lancaster Archery – Yes, you can adjust the draw weight on certain recurve bows"
+  autore: "Lancaster Archery Supply"
+  anno: 2024
+  url: "https://lancasterarchery.com/blogs/guides-and-information/yes-you-can-adjust-the-draw-weight-on-certain-recurve-bows"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "lancaster-compound-letoff"
+  titolo: "Lancaster Archery – What is compound bow let-off?"
+  autore: "Lancaster Archery Supply"
+  anno: 2023
+  url: "https://www.lancasterarchery.com/blog/what-is-compound-bow-let-off"
+  verificato: "2026-11"
+  etichetta: "calcolo"
+
+- id: "lancaster-release-aids"
+  titolo: "Lancaster Archery – Basic guide to archery release aids"
+  autore: "Lancaster Archery Supply"
+  anno: 2023
+  url: "https://lancasterarchery.com/blogs/training/heres-your-basic-guide-to-archery-release-aids"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "archery360-first-bow"
+  titolo: "Archery360 – How to buy an Olympic bow & All about ILF bows"
+  autore: "Archery Trade Association"
+  anno: 2021
+  url: "https://archery360.com/2021/05/20/how-to-buy-an-olympic-bow/"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "archery360-draw-weight"
+  titolo: "Archery360 – How much draw weight does your recurve bow need?"
+  autore: "Archery Trade Association"
+  anno: 2024
+  url: "https://archery360.com/?p=97171"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "archery360-rests"
+  titolo: "Archery360 – How to choose an arrow rest for a recurve bow"
+  autore: "Archery Trade Association"
+  anno: 2021
+  url: "https://archery360.com/2021/03/04/how-to-choose-an-arrow-rest-for-a-recurve-bow/"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "archery-gb-stabilisers"
+  titolo: "Archery GB – Beginner's guide to buying recurve stabilisers"
+  autore: "Archery GB"
+  anno: 2023
+  url: "https://archerygb.org/news/beginners-guide-to-buying-recurve-stabilisers"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "chiltern-archery-equipment"
+  titolo: "Chiltern Archery – What equipment do I need for recurve archery?"
+  autore: "Chiltern Archery"
+  anno: 2023
+  url: "https://www.chiltern-archery.co.uk/what-equipment-do-i-need-for-recurve-archery/"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "chiltern-archery-stringer"
+  titolo: "Chiltern Archery – Using a bow stringer"
+  autore: "Chiltern Archery"
+  anno: 2023
+  url: "https://www.chiltern-archery.co.uk/using-a-bow-stringer/"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "improve-archery-stacking"
+  titolo: "Improve Your Archery – Stacking: what it is and why it's bad"
+  autore: "Improve Your Archery"
+  anno: 2023
+  url: "https://improveyourarchery.com/stacking-what-it-is-and-why-its-bad/"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "improve-archery-numbers"
+  titolo: "Improve Your Archery – What the numbers on your bow limb mean"
+  autore: "Improve Your Archery"
+  anno: 2023
+  url: "https://improveyourarchery.com/what-the-numbers-on-your-bow-limb-mean-recurve-archery/"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "improve-archery-test"
+  titolo: "Improve Your Archery – A simple test to find the right draw weight"
+  autore: "Improve Your Archery"
+  anno: 2023
+  url: "https://improveyourarchery.com/a-simple-test-to-find-the-right-draw-weight-recurve-archery/"
+  verificato: "2026-11"
+  etichetta: "pratica"
+
+- id: "fiarc-regolamento"
+  titolo: "FIARC – Regolamento Tecnico FIARC"
+  autore: "FIARC"
+  anno: 2023
+  url: "https://www.fiarc.it"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "lam-regolamento-2026"
+  titolo: "LAM – Regolamento Lega Arcieri Medievali (7 marzo 2026)"
+  autore: "Lega Arcieri Medievali"
+  anno: 2026
+  url: "https://www.fiarc.it"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "cassazione-28832-2025"
+  titolo: "Corte di Cassazione Penale – Ordinanza 28832/2025 (Trasporto arco in auto)"
+  autore: "Corte di Cassazione"
+  anno: 2025
+  url: "https://www.cortedicassazione.it"
+  verificato: "2026-11"
+  etichetta: "ufficiale"
+
+- id: "manuale-fita-principiante"
+  titolo: "World Archery – Beginner's Manual (Manuale FITA del Principiante)"
+  autore: "World Archery"
+  anno: 2022
+  url: "https://www.worldarchery.sport"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

@@ -1,0 +1,39 @@
+# Testi e campi della pagina Quaderno. `percorso` è la posizione del dato nel profilo salvato (src/model/archivio.js).
+# tipo: misura = campo con unità · scelta = menu a tendina (opzioni elencate, oppure opzioni_da: <file di fatti>)
+sezioni:
+  - titolo: "👤 Misure Biometriche"
+    campi:
+      - { id: quad-altezza, percorso: datiFisici.altezzaCm, tipo: misura, etichetta: "Altezza:", unita: cm, segnaposto: "es. 175" }
+      - { id: quad-apertura-braccia, percorso: datiFisici.aperturaBracciaCm, tipo: misura, etichetta: "Apertura braccia a croce:", unita: cm, segnaposto: "es. 178" }
+      - { id: quad-allungo-amo, percorso: datiFisici.allungoAmoPollici, tipo: misura, etichetta: "Allungo AMO accertato:", unita: pollici, segnaposto: "es. 28" }
+      - id: quad-occhio
+        percorso: datiFisici.occhioDominante
+        predefinito: destro
+        tipo: scelta
+        etichetta: "Occhio dominante:"
+        opzioni:
+          - { valore: destro, testo: "Destro (Arco RH)" }
+          - { valore: sinistro, testo: "Sinistro (Arco LH)" }
+  - titolo: "🏹 Il Mio Arco"
+    campi:
+      - id: quad-tipo-arco
+        percorso: attrezzatura.tipoArco
+        tipo: scelta
+        etichetta: "Tipo di arco:"
+        segnaposto_scelta: "-- Seleziona il tuo arco --"
+        opzioni_da: archi
+      - { id: quad-lunghezza-arco, percorso: attrezzatura.lunghezzaArcoPollici, tipo: misura, etichetta: "Lunghezza totale arco:", unita: pollici, segnaposto: "es. 68" }
+      - { id: quad-libbre-nominali, percorso: attrezzatura.libbraggioNominaleLb, tipo: misura, etichetta: "Libbraggio nominale flettenti (@28\"):", unita: lb, segnaposto: "es. 24" }
+      - { id: quad-libbre-effettive, percorso: attrezzatura.libbraggioEffettivoStimatoLb, tipo: misura, etichetta: "Libbraggio effettivo al tuo allungo:", unita: lb, segnaposto: "es. 26" }
+  - titolo: "🎯 Le Mie Frecce"
+    larga: true
+    colonne:
+      - - { id: quad-freccia-materiale, percorso: frecce.materiale, vuoto: "", tipo: misura, etichetta: "Materiale aste (Carbonio, Alluminio, Legno):", unita: tipo, segnaposto: "es. Carbonio sottile o Cedro" }
+        - { id: quad-freccia-lunghezza, percorso: frecce.lunghezzaAstaPollici, tipo: misura, etichetta: "Lunghezza asta tagliata:", unita: pollici, segnaposto: "es. 29" }
+      - - { id: quad-freccia-spine, percorso: frecce.spine, vuoto: "", tipo: misura, etichetta: "Spine (flessione nominale):", unita: def, segnaposto: "es. 700 oppure 45-50#" }
+        - { id: quad-freccia-punta, percorso: frecce.pesoPuntaGrani, tipo: misura, etichetta: "Peso della punta:", unita: grani, segnaposto: "es. 100 o 125" }
+azioni:
+  salva: "💾 Salva Dati nel Dispositivo"
+  esporta: "⬇️ Esporta Dati Personali (JSON)"
+  importa: "⬆️ Importa da JSON"
+  cancella: "🗑️ Cancella tutti i dati"

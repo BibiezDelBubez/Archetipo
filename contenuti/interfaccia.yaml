@@ -1,0 +1,98 @@
+# Etichette e messaggi dell'interfaccia: tutto quello che l'app dice e che non è un fatto sul tiro con l'arco.
+# Si usano nel codice con t('percorso.della.chiave'). {{$nome}} è un valore che il codice inserisce
+# al momento di mostrare il testo; {{misure.…}} e {{conta:…}} si sostituiscono alla compilazione.
+# `npm run check` controlla che ogni chiave usata nel codice esista qui.
+
+app:
+  nome: "Archetipo"
+  simbolo: "🏹"
+  sottotitolo: "La bussola per chi comincia a tirare con l'arco"
+
+guscio:
+  logo_aria: "Torna alla home di Archetipo"
+  menu_aria: "Navigazione principale"
+  piede:
+    copyright: "**Archetipo** © 2026 Michel Papetti. Guida didattica e libera per il tiro con l'arco."
+    nota: "Non sostituisce il corso base e l'istruttore al campo. Funziona 100% offline, nessun cookie o tracciamento."
+    separatore: "•"
+    collegamenti:
+      - { testo: "Norme di sicurezza", pagina: "sicurezza" }
+      - { testo: "Fonti e bibliografia", pagina: "fonti" }
+      - { testo: "Gestione dati locali", pagina: "quaderno" }
+
+# Etichette di attendibilità dei dati (regola 6.3 di AGENTS.md)
+etichette:
+  ufficiale: "✅ Ufficiale"
+  pratica: "🧭 Regola pratica"
+  calcolo: "🧮 Calcolo"
+  informazione: "📖 Informazione"
+  da-verificare: "⚠️ Da verificare"
+
+vuoto: "—"
+
+avvisi:
+  istruttore:
+    tipo: "sicurezza"
+    titolo: "Importante: Non sostituisce l'istruttore e il corso base"
+    testo: "Questa guida ti aiuta a orientarti tra termini, misure e discipline, ma non sostituisce un corso base in una società arcieristica riconosciuta (FITArco o FIARC) e l'assistenza di un istruttore qualificato per la tua sicurezza e la corretta impostazione tecnica."
+  tiro_a_vuoto:
+    tipo: "sicurezza"
+    titolo: "Il tiro a vuoto (Dry Fire) distrugge l’arco"
+    testo: "MAI rilasciare la corda senza una freccia incoccata. L’energia accumulata nei flettenti, non trovando la massa della freccia da spingere, si scarica istantaneamente sulla struttura provocando l’esplosione dei flettenti e schegge pericolosissime per il viso e per gli occhi."
+
+fonte:
+  pulsante: "📖 Fonte"
+  capitolo_breve: " (Cap. {{$capitolo}})"
+
+modal_fonte:
+  titolo: "Dettagli della Fonte"
+  chiudi_aria: "Chiudi finestra"
+  autore: "Autore / Ente:"
+  tipo: "Tipo di pubblicazione:"
+  capitolo: "Capitolo / Paragrafo di riferimento:"
+  esterno: "Riferimento esterno:"
+  verificato: "Verificato:"
+
+scheda:
+  in_una_riga: "In una riga:"
+
+tabella:
+  vuota: "Nessun dato da visualizzare nella tabella."
+
+flusso:
+  non_trovato: "Nodo del percorso non trovato."
+  risultato: "🎯 Risultato del percorso"
+  conclusione: "Conclusione"
+  consiglio: "Consiglio:"
+  indietro: "← Torna al passo precedente"
+  ricomincia: "Ricomincia percorso ↺"
+  passo: "Passo {{$numero}}"
+
+messaggi:
+  misure_salvate: "Misure salvate nel tuo Quaderno di Tiro!"
+  riepilogo_copiato: "Riepilogo copiato negli appunti!"
+  riepilogo_testo: "SCHEDA ARCHETIPO\nAllineamento: {{$allineamento}}\nApertura braccia: {{$apertura}} cm\nLibbraggio: {{$libbraggio}} lb"
+  quaderno_salvato: "Dati salvati con successo sul tuo dispositivo!"
+  quaderno_cancellato: "Dati cancellati con successo."
+  conferma_cancellazione: "Sei sicuro di voler cancellare tutti i dati del tuo quaderno?"
+  import_formato_non_valido: "Formato non valido: il file deve contenere un oggetto JSON."
+  import_riuscita: "Profilo importato con successo!"
+  import_errore: "Errore nella lettura del JSON: {{$dettaglio}}"
+
+# Messaggi dei calcoli del modello
+errori:
+  valore_non_numerico: "Valore non numerico"
+  tipo_non_valido: "Tipo di dato non valido: previsto numero o testo"
+  campo_vuoto: "Campo vuoto"
+  valore_non_valido: "Valore non valido: \"{{$valore}}\""
+  apertura_fuori_scala: "Apertura braccia fuori scala: inserire un valore tra {{$min}} e {{$max}} cm."
+  allungo_fuori_intervallo: "Allungo fuori intervallo plausibile ({{$min}}-{{$max}}\")."
+  taglia_flettenti: "Taglia flettenti non valida: scegliere tra S (Short), M (Medium), L (Long)."
+  riser_non_supportato: "Misura riser non supportata: {{$riser}}\". Usare 23\", 25\" o 27\"."
+  libbraggio_non_valido: "Libbraggio scritto non valido: inserire un valore tra {{$min}} e {{$max}} lb."
+  parametri_compound: "Parametri compound non validi."
+  misure_foc: "Misure per FOC non valide."
+
+avvisi_calcolo:
+  stima_libbraggio: "È una stima: il peso vero si misura con la bilancia al campo o in negozio."
+  regola_spine: "Regola pratica per tiro tradizionale. Verificare la rosata con la prova delle frecce spennate."

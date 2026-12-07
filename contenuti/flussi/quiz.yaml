@@ -1,0 +1,242 @@
+regola_pareggio: "In caso di parità di punteggio, l'app mostra entrambe le strade consigliate evidenziando per ciascuna il motivo specifico."
+frase_conclusiva: "Non stai firmando un contratto: la scelta non è vincolante per sempre. Prova con gli archi della scuola durante il corso base."
+
+domande:
+  - id: "q1-carattere"
+    titolo: "Che cosa ti dà più soddisfazione?"
+    spiegazione: "Il tuo temperamento personale è la chiave per divertirti a lungo."
+    opzioni:
+      - testo: "Vedere i numeri salire e perfezionare lo stesso millimetro di mira"
+        punti:
+          olimpico: 3
+          compound: 3
+          arco-nudo: 1
+      - testo: "Camminare nella natura e stimare la distanza a occhio tra gli alberi"
+        punti:
+          arco-nudo: 2
+          longbow: 3
+          istintivo: 3
+      - testo: "Tirare con un arco semplice ed essenziale affidandomi alla pura sensazione del corpo"
+        punti:
+          longbow: 3
+          istintivo: 3
+      - testo: "Vivere il fascino del Medioevo, il costume d'epoca e i tornei storici"
+        punti:
+          arco-storico: 4
+      - testo: "Muoovermi, correre e scoccare col fiato corto e il cuore che batte"
+        punti:
+          run-archery: 4
+
+  - id: "q2-ambiente"
+    titolo: "Qual è la tua domenica ideale?"
+    spiegazione: "L'ambiente di tiro incide sulle tue abitudini di fine settimana."
+    opzioni:
+      - testo: "Un campo sportivo curato al sole, con i bersagli a distanza fissa"
+        punti:
+          olimpico: 3
+          compound: 2
+          arco-nudo: 2
+      - testo: "Un sentiero nel bosco, tra radure e colline, scoprendo una piazzola dopo l'altra"
+        punti:
+          arco-nudo: 2
+          longbow: 3
+          istintivo: 3
+          compound: 2
+      - testo: "Un borgo antico o una fortezza medievale con una rievocazione storica"
+        punti:
+          arco-storico: 4
+      - testo: "Un circuito da cross-country podistico dove alternare corsa e frecce"
+        punti:
+          run-archery: 4
+
+  - id: "q3-mirino"
+    titolo: "Come ti poni verso la tecnologia e il mirino?"
+    spiegazione: "Ci sono archi spogliati di tutto e archi con ottiche ad alta tecnologia."
+    opzioni:
+      - testo: "Voglio la massima precisione possibile con mirino, lenti o diottra"
+        punti:
+          compound: 3
+          olimpico: 2
+      - testo: "Voglio un mirino essenziale senza lenti (stile olimpico)"
+        punti:
+          olimpico: 3
+      - testo: "Niente mirini: voglio mirare guardando la freccia o il bersaglio"
+        punti:
+          arco-nudo: 3
+          istintivo: 3
+          longbow: 3
+          arco-storico: 2
+
+  - id: "q4-tempo"
+    titolo: "Quanto tempo hai da dedicare durante la settimana?"
+    spiegazione: "La frequenza delle sessioni orienta la disciplina."
+    opzioni:
+      - testo: "Sessioni regolari da 45-60 minuti la sera o al campo vicino"
+        punti:
+          olimpico: 2
+          arco-nudo: 3
+          compound: 2
+      - testo: "Mezze giornate o giornate intere nel fine settimana da passare all'aperto"
+        punti:
+          longbow: 3
+          istintivo: 3
+          arco-storico: 2
+      - testo: "Un allenamento atletico misto con corsa infra-settimanale"
+        punti:
+          run-archery: 4
+
+  - id: "q5-budget"
+    titolo: "Come preferisci gestire l'investimento iniziale?"
+    spiegazione: "Niente cifre fisse: conta se preferisci modularità o pezzi essenziali."
+    opzioni:
+      - testo: "Pochi pezzi essenziali e subito pronto per tirare"
+        punti:
+          longbow: 2
+          istintivo: 3
+          arco-nudo: 2
+      - testo: "Un riser componibile modulare che duri anni, cambiando solo i flettenti"
+        punti:
+          olimpico: 3
+          arco-nudo: 3
+      - testo: "Pronto a investire in un attrezzo tecnologico completo e performante"
+        punti:
+          compound: 4
+      - testo: "Mi piace procurarmi o confezionare anche accessori e costumi artigianali"
+        punti:
+          arco-storico: 4
+
+  - id: "q6-ripetizione"
+    titolo: "Tirare 72 volte esattamente lo stesso tiro:"
+    spiegazione: "Per alcuni è rilassante come una meditazione, per altri è monotono."
+    opzioni:
+      - testo: "Rilassante e stimolante: voglio battere il mio record freccia dopo freccia"
+        punti:
+          olimpico: 3
+          compound: 3
+          arco-nudo: 2
+      - testo: "Monotono: preferisco cambiare distanza, inclinazione e bersaglio a ogni tiro"
+        punti:
+          longbow: 3
+          istintivo: 3
+          arco-nudo: 2
+      - testo: "Preferisco la dinamica di movimento e la velocità"
+        punti:
+          run-archery: 3
+
+  - id: "q7-frecce"
+    titolo: "Che rapporto vorresti con le tue frecce?"
+    spiegazione: "I materiali delle frecce condizionano anche le regole delle gare."
+    opzioni:
+      - testo: "Aste in carbonio o alluminio modernissime, perfettamente identiche tra loro"
+        punti:
+          olimpico: 3
+          compound: 3
+          arco-nudo: 2
+      - testo: "Solo frecce di legno con piume naturali di tacchino, anche se richiedono cura"
+        punti:
+          longbow: 4
+          arco-storico: 3
+          istintivo: 2
+      - testo: "Qualsiasi freccia purché voli bene e sia robusta"
+        punti:
+          istintivo: 3
+          arco-nudo: 2
+          run-archery: 2
+
+  - id: "q8-meccanica"
+    titolo: "Ti piace calibrare e mettere a punto con micrometri e chiavi a brugola?"
+    spiegazione: "Alcune discipline chiedono molta messa a punto meccanica."
+    opzioni:
+      - testo: "Moltissimo, sono uno 'smanettone' di pesi, viti e regolazioni millimetriche"
+        punti:
+          compound: 3
+          olimpico: 3
+      - testo: "Un po' sì, ma senza esagerare: mi bastano bottoncino e allineamento"
+        punti:
+          arco-nudo: 3
+      - testo: "Per niente: prendo l'arco, monto la corda e tiro"
+        punti:
+          longbow: 3
+          istintivo: 3
+          arco-storico: 2
+
+  - id: "q9-club"
+    titolo: "Quale struttura hai più facilmente vicino a casa?"
+    spiegazione: "Il club più comodo è spesso la scelta migliore per iniziare."
+    opzioni:
+      - testo: "Un campo da tiro alla targa all'aperto o una palestra per l'indoor"
+        punti:
+          olimpico: 3
+          arco-nudo: 3
+          compound: 2
+      - testo: "Un percorso nel bosco o collinare per tiro di campagna e 3D"
+        punti:
+          istintivo: 3
+          longbow: 3
+          arco-nudo: 2
+          compound: 2
+      - testo: "Una compagnia di arcieri storici o rievocatori"
+        punti:
+          arco-storico: 4
+      - testo: "Un parco o centro polisportivo con pista podistica"
+        punti:
+          run-archery: 3
+
+  - id: "q10-obiettivo"
+    titolo: "Qual è il tuo sogno da arciere?"
+    spiegazione: "La tua meta ideale ti darà la direzione iniziale."
+    opzioni:
+      - testo: "Partecipare a gare federali di tiro alla targa guardando alle Olimpiadi"
+        punti:
+          olimpico: 4
+      - testo: "Tirare nel bosco a sagome tridimensionali di animali o piazzole in pendenza"
+        punti:
+          istintivo: 3
+          arco-nudo: 3
+          longbow: 3
+      - testo: "Raggiungere la massima efficienza meccanica possibile a distanze elevate"
+        punti:
+          compound: 4
+      - testo: "Rievocare le gesta degli arcieri storici medievali in abito filologico"
+        punti:
+          arco-storico: 4
+      - testo: "Combinare atletismo, corsa campestre e rapidità di tiro"
+        punti:
+          run-archery: 4
+
+profili_risultato:
+  olimpico:
+    titolo: "Arco olimpico (Tiro alla targa)"
+    perche: "Ti appassiona la precisione pura, il controllo del gesto millimetrico e la soddisfazione di vedere il punteggio salire gara dopo gara. L'arco take-down ILF con mirino ti offre la massima modularità sportiva."
+    primo_passo: "Iscriviti a un corso base FITArco; imparerai con il ricurvo della scuola."
+  arco-nudo:
+    titolo: "Arco nudo (Barebow)"
+    perche: "Cerchi la precisione dell'arco moderno (riser in metallo ed elevata stabilità), ma senza l'intermediazione del mirino. Puoi tirare sia in targa sia nei percorsi nel bosco (3D e campagna)."
+    primo_passo: "Comincia con un riser ILF: potrai togliere o aggiungere mirini in qualunque momento."
+  compound:
+    titolo: "Compound (Arco tecnologico)"
+    perche: "Ami la meccanica, l'alta tecnologia e la velocità. Con il let-off a pieno allungo tieni solo una minima frazione del peso, mirando con lente e sganciando col meccanismo."
+    primo_passo: "Fai prima un corso base col ricurvo per apprendere la postura, poi fatti misurare l'allungo esatto in negozio con lo sgancio."
+  longbow:
+    titolo: "Longbow tradizionale"
+    perche: "Ami la tradizione pura, la nobiltà del legno e il tiro nel bosco. Con sole frecce in legno e penne naturali, gareggerai soprattutto nel 3D e nella campagna."
+    primo_passo: "Non comprare archi pesanti: impara le basi con un arco leggero della scuola prima di scegliere il tuo longbow."
+  istintivo:
+    titolo: "Arco istintivo (Tradizionale con riser in legno)"
+    perche: "Cerchi un arco compatto e scattante in legno per goderti il tiro nei percorsi naturali (3D e campagna), senza accessori né tabelle, affidandoti al colpo d'occhio."
+    primo_passo: "Frequenta il corso base; scoprirai se preferisci ancorare alla bocca o alla mandibola."
+  arco-storico:
+    titolo: "Arco storico e medievale (LAM / Rievocazione)"
+    perche: "Il fascino del Medioevo, il costume d'epoca e i tornei nei borghi storici sono la tua vocazione. Frecce di legno e studio filologico dei materiali ti attendono."
+    primo_passo: "Contatta una compagnia storica locale o iscritta alla LAM / FIARC per scoprire le loro attività e le regole sul costume."
+  run-archery:
+    titolo: "Run Archery (Corsa e tiro rapido)"
+    perche: "Non ami stare fermo per ore: cerchi una sfida sportiva intensa che combini resistenza atletica di corsa e lucidità di mira col battito cardiaco elevato."
+    primo_passo: "Impara la sicurezza e il caricamento veloce delle frecce durante un corso base federale."
+
+meta:
+  fonti:
+    - id: "world-archery-recurve-101"
+  verificato: "2026-11"
+  etichetta: "pratica"
+  capitolo: "7.3"

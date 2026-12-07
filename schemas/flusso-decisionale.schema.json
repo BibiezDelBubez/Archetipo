@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "required": [
+    "id",
+    "titolo",
+    "in_una_riga",
+    "capitolo",
+    "fonti",
+    "verificato",
+    "etichetta",
+    "nodo_iniziale",
+    "nodi"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "titolo": {
+      "type": "string"
+    },
+    "in_una_riga": {
+      "type": "string"
+    },
+    "capitolo": {
+      "type": "string"
+    },
+    "verificato": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}$"
+    },
+    "etichetta": {
+      "$ref": "comune#/definitions/etichetta"
+    },
+    "nodo_iniziale": {
+      "type": "string"
+    },
+    "nodi": {
+      "type": "array"
+    },
+    "fonti": {
+      "$ref": "comune#/definitions/fonti"
+    }
+  },
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema di un flusso decisionale"
+}

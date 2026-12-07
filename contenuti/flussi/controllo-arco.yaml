@@ -1,0 +1,77 @@
+id: "flusso-controllo-arco"
+titolo: "Il mio arco va bene?"
+in_una_riga: "I tre controlli del Capitolo 8 per scoprire se tenere, adattare o cambiare il tuo arco."
+capitolo: "8.6"
+fonti:
+  - id: "fitarco-rtt-libro4-2026"
+verificato: "2026-11"
+etichetta: "pratica"
+nodo_iniziale: "step-sicurezza"
+nodi:
+  - id: "step-sicurezza"
+    domanda: "Controllo 1: L'arco è in perfetto stato di sicurezza?"
+    dettagli: "Ispeziona con buona luce: crepe, schegge o scollature (delaminazione) sui flettenti; corda sfilacciata o servizio consumato; viti allentate o crepe sul riser."
+    opzioni:
+      - testo: "Sì, non presenta alcun segno di danno o delaminazione"
+        nodo_successivo: "step-mano"
+      - testo: "No, ha crepe, scollature o fili rotti sulla corda (o ho forti dubbi)"
+        esito:
+          tipo: "CAMBIALO / NON USARLO"
+          consiglio: "Non incoccare e non tirare mai: l'arco accumula troppa energia cinetica e rischia di esplodere al viso. Portalo da un istruttore esperto o sostituiscilo."
+
+  - id: "step-mano"
+    domanda: "Controllo 2a: L'arco è della mano giusta per il tuo occhio dominante?"
+    dettagli: "Se sei destrorso tiri la corda con la destra; se sei mancino con la sinistra. L'occhio dominante deve essere allineato con la mano di trazione (oppure hai deciso con l'istruttore di chiudere l'occhio opposto)."
+    opzioni:
+      - testo: "Sì, mano e occhio coincidono (o uso la soluzione concordata con l'istruttore)"
+        nodo_successivo: "step-libbraggio"
+      - testo: "No, ho dominanza crociata o l'arco è del verso opposto a quello con cui tiro"
+        esito:
+          tipo: "DECIDI CON L'ISTRUTTORE / CAMBIALO"
+          consiglio: "Un arco destro non diventa mancino. Se decidi di tirare seguendo l'occhio dominante dovrai cambiare l'arco con uno del verso corretto."
+
+  - id: "step-libbraggio"
+    domanda: "Controllo 2b: Il libbraggio e la lunghezza sono adatti al tuo corpo e alla tua tecnica attuale?"
+    dettagli: "Riesci a tirare senza tremare a pieno allungo, senza alzare la spalla e senza portare la testa verso la corda? (Per adulti principianti indicativamente tra 18 e 26-28 lb)."
+    opzioni:
+      - testo: "Sì, riesco a tenderlo agevolmente e la lunghezza corrisponde al mio allungo"
+        nodo_successivo: "step-regole"
+      - testo: "No, è troppo pesante o troppo corto per il mio allungo"
+        nodo_successivo: "step-take-down"
+
+  - id: "step-take-down"
+    domanda: "L'arco è un modello smontabile (take-down) con attacco ILF o flettenti sostituibili?"
+    dettagli: "Nei modelli take-down è possibile sostituire solo i due bracci flessibili senza dover ricomprare l'intero arco."
+    opzioni:
+      - testo: "Sì, è un ricurvo smontabile"
+        esito:
+          tipo: "ADATTALO"
+          consiglio: "Conserva il tuo riser e acquista o noleggia una coppia di flettenti più leggeri ed economici (20-24 lb). Potrai rimontare i flettenti attuali quando avrai sviluppato muscolatura e tecnica."
+      - testo: "No, è un arco monopezzo in un solo blocco di legno"
+        esito:
+          tipo: "TIENILO PER DOPO"
+          consiglio: "Un monopezzo non si può alleggerire. Non sforzarti per non rovinare la tecnica: tienilo custodito per quando sarai più allenato e comincia con un arco leggero della scuola."
+
+  - id: "step-regole"
+    domanda: "Controllo 3: L'arco e gli accessori sono ammessi nella disciplina che hai scelto?"
+    dettagli: "Verifica nella matrice: es. mirino e clicker nell'olimpico; anello da 12,2 cm nell'arco nudo; sole frecce in legno nel longbow; niente olimpico nel 3D."
+    opzioni:
+      - testo: "Sì, rispetta tutte le regole della divisione scelta"
+        esito:
+          tipo: "TIENILO COSÌ COM'È"
+          consiglio: "Il tuo arco è sicuro, adatto a te e conforme al regolamento. Puoi usarlo con serenità!"
+      - testo: "No, ha accessori non ammessi o mancano pezzi obbligatori"
+        nodo_successivo: "step-modificabile"
+
+  - id: "step-modificabile"
+    domanda: "Si tratta di accessori smontabili o aggiungibili (mirino, pesi, stabilizzatori, tipo di frecce)?"
+    dettagli: "Spesso per passare dall'olimpico all'arco nudo basta svitare mirino e stabilizzatori."
+    opzioni:
+      - testo: "Sì, posso togliere o cambiare gli accessori facilmente"
+        esito:
+          tipo: "ADATTALO"
+          consiglio: "Basta configurare gli accessori giusti per la divisione in cui vuoi gareggiare. Consulta la tabella degli accessori!"
+      - testo: "No, le caratteristiche incompatibili sono strutturali (es. riser in alluminio per fare istintivo)"
+        esito:
+          tipo: "TIENILO PER UN'ALTRA STRADA"
+          consiglio: "Tienilo per tirare nelle discipline in cui è ammesso (es. arco nudo) e procurati l'arco adatto per la tua nuova passione."

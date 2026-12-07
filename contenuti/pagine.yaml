@@ -1,0 +1,286 @@
+# Le pagine di Archetipo: quali esistono, in che ordine, con quali blocchi.
+# Per aggiungere, togliere o riordinare una sezione si cambia questo file.
+# Il codice sa COME disegnare ogni tipo di blocco (src/view/blocchi/); qui c'è COSA mostrare.
+#
+# Campi di una pagina:   id (è anche l'indirizzo #id) · menu (voce del menu; senza menu la pagina resta fuori) · blocchi
+# Tipi di blocco:        intestazione · avviso · riquadro · titolo · testo · collegamenti · schede · tabella
+#                        matrice-filtro · matrice-tabella · quiz · flusso · calcolatori · percorso · quaderno
+#                        regole-sicurezza · glossario · elenco-fonti
+# Nei testi:             **grassetto** · *corsivo* · `codice` · [testo](#pagina) · \ a fine riga = a capo
+#                        {{misure.compound.massimo_regolamentare_libbre}} · {{conta:archi}} · {{$valore}} (vedi segnaposto.js)
+
+- id: home
+  menu: "Home"
+  blocchi:
+    - tipo: intestazione
+      variante: app
+    - tipo: avviso
+      avviso: istruttore
+    - tipo: collegamenti
+      titolo: "Cosa vuoi sapere?"
+      descrizione: "Seleziona una delle cinque domande fondamentali o consulta le regole di sicurezza:"
+      voci:
+        - pagina: archi
+          icona: "🏹"
+          colore: blu
+          titolo: "1. Quali sono i vari tipi di arco?"
+          testo: "I {{conta:archi}} tipi di arco: ricurvo olimpico, arco nudo, compound, longbow, istintivo, selfbow e da cavallo. Con anatomia e decodifica delle scritte sui flettenti."
+          pulsante: "Scopri gli archi →"
+        - pagina: discipline
+          icona: "🎯"
+          colore: bosco
+          titolo: "2. Quali sono le discipline del tiro con l'arco?"
+          testo: "Tiro alla targa (all'aperto e al chiuso), tiro di campagna, 3D e tiro storico. Regole, visuali, distanze e cosa succede in 30 secondi di gara."
+          pulsante: "Scopri le discipline →"
+        - pagina: matrice
+          icona: "📋"
+          colore: oro-scuro
+          titolo: "3. Quali archi sono ammessi in ogni disciplina?"
+          testo: "La matrice ufficiale 5x5: scopri cosa è ammesso, cosa è vietato e le trappole più comuni (clicker nell'arco nudo, frecce di legno nel longbow). Con filtro \"Ho questo arco\"."
+          pulsante: "Consulta la matrice →"
+        - pagina: quiz
+          icona: "🧭"
+          colore: rosso
+          titolo: "4. Come capisco quale disciplina è meglio per me?"
+          testo: "Il quiz orientativo: rispondi a {{conta:quiz}} domande per scoprire quale arco e quale disciplina si adattano meglio al tuo carattere, al tuo tempo e alle strutture della tua zona."
+          pulsante: "Fai il quiz →"
+        - pagina: percorso
+          icona: "📏"
+          colore: nero-bersaglio
+          titolo: "5. Come capisco quale arco e frecce fanno per me?"
+          testo: "Percorso pratico con il metro da sarta: misura la tua apertura delle braccia, calcola allungo, lunghezza dell'arco, libbraggio iniziale e scegli le frecce adatte."
+          pulsante: "Inizia il percorso →"
+        - pagina: controllo-arco
+          icona: "🔍"
+          colore: ambra
+          titolo: "Ho già un arco: va bene per iniziare?"
+          testo: "Hai trovato un arco in cantina o ne hai ricevuto uno in regalo? Percorri il flusso di diagnosi per sapere se puoi usarlo in sicurezza."
+          pulsante: "Verifica il tuo arco →"
+    - tipo: collegamenti
+      variante: riquadri
+      voci:
+        - pagina: calcolatori
+          titolo: "🧮 Calcolatori e formule balistiche"
+          testo: "Calcola allungo AMO, stima dall'apertura delle braccia, lunghezza consigliata, combinazione riser/flettenti, libbraggio vero, compound let-off e spine per aste in legno."
+          pulsante: "Apri i calcolatori →"
+          stile: primario
+        - pagina: sicurezza
+          titolo: "📖 Sicurezza e Legge"
+          testo: "Il divieto assoluto del tiro a vuoto (dry fire), trasporto dell'arco secondo la legge italiana, porto e uso nei luoghi pubblici e privati."
+          pulsante: "Leggi le norme di sicurezza →"
+          stile: secondario
+
+- id: archi
+  menu: "Archi"
+  blocchi:
+    - tipo: intestazione
+      titolo: "I tipi di arco"
+      descrizione: "Ogni arco ha una storia, una forma e una destinazione sportiva. Scegli una scheda o prova il percorso per riconoscere il tuo arco."
+      azioni:
+        - { testo: "🧮 Calcolatore Riser + Flettenti", pagina: calcolatori }
+        - { testo: "🔍 Il mio arco va bene?", pagina: controllo-arco }
+    - tipo: riquadro
+      bordo: blu
+      titolo: "📖 Come decifrare le scritte sui flettenti ILF"
+      intro: "Sui flettenti ricurvi moderni si trova quasi sempre una scritta standard come: `25H 68 24# / 23H 66 26#`. Ecco il significato esatto di ogni elemento:"
+      colonne:
+        - titolo: "25H 68 24#"
+          colore: blu
+          testo: |-
+            **25H:** Montati su un riser (handle) standard da **25 pollici**.\
+            **68:** L'arco finito misura **68 pollici** di lunghezza totale.\
+            **24#:** Il libbraggio nominale è di **24 libbre** misurate a un allungo standard AMO di {{misure.libbraggio.allungo_riferimento_amo_pollici}} pollici.
+        - titolo: "23H 66 26#"
+          colore: ambra
+          testo: |-
+            **23H:** Se monti gli STESSI flettenti su un riser più corto da **23 pollici**:\
+            **66:** L'arco diventa più corto di 2 pollici (**66"**).\
+            **26#:** I flettenti lavorano con un angolo più acuto, aumentando il libbraggio di circa **+2 libbre** (**26#**).
+      colonne_stile: riquadri
+      nota: "💡 **Regola d'oro:** Ogni 2 pollici in meno di riser, l'arco si accorcia di 2\" e guadagna circa 2 libbre di carico."
+    - tipo: riquadro
+      titolo: "🧩 Anatomia e parti fondamentali dell'arco"
+      griglia:
+        - titolo: "Riser (Impugnatura)"
+          testo: "Il corpo centrale rigido. Può essere in legno monolitico o in metallo/carbonio con attacchi ILF o vite."
+        - titolo: "Flettenti (Limbs)"
+          testo: "I due bracci elastici (superiore e inferiore) che accumulano l'energia potenziale durante la trazione."
+        - titolo: "Corda (String) e Punto d'Incocco"
+          testo: "Fili intrecciati (Dacron o materiali moderni ad alto modulo) con il serving protettivo e i riferimenti (nock point) per la freccia."
+        - titolo: "Brace Height (Altezza brace / Bandone)"
+          testo: "La distanza tra il punto più profondo dell'impugnatura e la corda a riposo. Si regola attorcigliando la corda."
+    - tipo: titolo
+      testo: "Tutti i {{conta:archi}} tipi di arco"
+    - tipo: schede
+      fatti: archi
+      titolo: nome
+      titolo_en: nome_en
+      in_una_riga: in_una_riga
+      dettagli:
+        - { campo: materiale, etichetta: "Materiali tipici:" }
+        - { campo: forma, etichetta: "Forma e profilo:" }
+        - { campo: come_riconoscerlo, etichetta: "Come riconoscerlo al volo:" }
+        - { campo: vantaggi, etichetta: "Punti di forza:" }
+        - { campo: limiti, etichetta: "Limiti o complessità:" }
+        - { campo: storia, etichetta: "Cenni storici:" }
+
+- id: discipline
+  menu: "Discipline"
+  blocchi:
+    - tipo: intestazione
+      titolo: "Le discipline del tiro con l'arco"
+      descrizione: "Dalla targa olimpica ai percorsi immersi nel bosco (campagna e 3D): bersagli, distanze e regole di gara."
+      azioni:
+        - { testo: "📋 Quali archi sono ammessi? (Matrice)", pagina: matrice }
+        - { testo: "🧭 Quale disciplina fa per me? (Quiz)", pagina: quiz }
+    - tipo: riquadro
+      bordo: bosco
+      titolo: "🎯 Le tipologie di bersaglio"
+      colonne:
+        - titolo: "Visuali Tonde da Targa (10 anelli concentrici)"
+          testo: "Cerchi colorati: Giallo (10-9), Rosso (8-7), Blu (6-5), Nero (4-3), Bianco (2-1). Se la freccia tocca anche di un millimetro la linea divisoria, si assegna il punteggio maggiore."
+        - titolo: "Sagome Tridimensionali 3D (animali in gomma)"
+          testo: "Sagome a grandezza naturale disposte nel sottobosco a distanze sconosciute. Zone di punteggio incise sul corpo: Spot (11/10 punti), Vital (8 punti), Body (5 punti)."
+    - tipo: titolo
+      testo: "Tutte le discipline"
+    - tipo: schede
+      fatti: discipline
+      titolo: nome
+      titolo_en: famiglia
+      in_una_riga: in_una_riga
+      margine: 8
+      dettagli:
+        - { campo: federazione, etichetta: "Federazione / Circuito:" }
+        - { campo: ambiente, etichetta: "Ambiente di gara:" }
+        - { campo: bersaglio, etichetta: "Bersagli e visuali:" }
+        - { campo: punteggi, etichetta: "Punteggi:" }
+        - { campo: gara_tipo, etichetta: "Come si svolge una gara tipica:" }
+        - { campo: esempio_gara_30s, etichetta: "30 secondi di gara (cosa provi):" }
+        - { campo: note_trappole, etichetta: "Attenzione alle trappole di regolamento:" }
+    - tipo: titolo
+      testo: "Classi d’età e distanze giovanili"
+      descrizione: "Le distanze variano in base alla classe d’età e alla divisione di tiro."
+    - tipo: tabella
+      fatti: classi
+      didascalia: "Classi d’età e distanze ufficiali FITArco per principianti e giovani"
+      colonne:
+        - { campo: nome, titolo: "Classe d’età" }
+        - { campo: eta, titolo: "Fascia anagrafica" }
+        - { campo: distanze_targa_outdoor, titolo: "Targa all’aperto" }
+        - { campo: distanze_targa_indoor, titolo: "Targa al chiuso (18m)" }
+        - { campo: picchetto_campagna, titolo: "Picchetto Campagna" }
+
+- id: matrice
+  menu: "Matrice"
+  blocchi:
+    - tipo: intestazione
+      titolo: "Quale arco per quale disciplina"
+      descrizione: "La matrice ufficiale FITArco che incrocia le {{conta:divisioni}} divisioni con le discipline sportive, evidenziando regole e trappole comuni."
+    - tipo: matrice-filtro
+      testi: matrice
+    - tipo: riquadro
+      bordo: rosso
+      titolo: "⚠️ Attenzione alle trappole più comuni:"
+      livello: 3
+      titolo_colore: rosso
+      elenco:
+        - "**Longbow FITArco:** sono obbligatorie esclusivamente *frecce in legno con penne naturali*. Le frecce in carbonio non sono ammesse in gara."
+        - "**Arco Olimpico nel 3D:** l'arco olimpico con mirino e stabilizzatori *NON è ammesso* nelle gare 3D FITArco (pensate per archi privi di mirino o compound)."
+        - "**Compound FITArco:** limite massimo regolamentare invalicabile di *{{misure.compound.massimo_regolamentare_libbre}} libbre di picco*. Gli archi da caccia da 70# vanno scaricati sotto le {{misure.compound.massimo_regolamentare_libbre}}#."
+        - "**Targa all'aperto:** longbow e arco istintivo *non hanno una divisione separata*: gareggiano inseriti dentro la divisione *Arco Nudo* a 50 metri."
+        - "**Clicker nell'Arco Nudo:** qualsiasi dispositivo di controllo dell'allungo sonoro o visivo (clicker) è *severamente vietato*."
+        - "**Assegnazione picchetti Campagna:** nella FITArco si assegnano *per divisione* (es. rosso per olimpico/compound, blu per arco nudo); nella FIARC si assegnano *per fascia d'età*."
+    - tipo: titolo
+      testo: "La Matrice Completa ({{conta:matrice}} combinazioni)"
+      descrizione: "Tutte le caselle compilate senza buchi secondo le normative ufficiali federali."
+    - tipo: matrice-tabella
+      testi: matrice
+
+- id: quiz
+  menu: "Quiz"
+  blocchi:
+    - tipo: quiz
+      testi: quiz
+
+- id: percorso
+  menu: "Percorso"
+  blocchi:
+    - tipo: intestazione
+      titolo: "Cosa mi serve: percorso guidato con il metro in mano"
+      descrizione: "Misura il tuo corpo, trova lunghezza e libbraggio dell'arco, scopri quali frecce e protezioni comprare subito."
+    - tipo: percorso
+      testi: percorso
+
+- id: controllo-arco
+  menu: "Controllo Arco"
+  blocchi:
+    - tipo: intestazione
+      titolo: "Il mio arco va bene?"
+      descrizione: "I tre controlli essenziali (Sicurezza, Adattabilità al corpo, Regole di gara) per decidere se tenerlo, adattarlo o cambiarlo."
+    - tipo: flusso
+      flusso: controllo-arco
+
+- id: calcolatori
+  menu: "Calcolatori"
+  blocchi:
+    - tipo: intestazione
+      titolo: "Calcolatori e convertitori"
+      descrizione: "Formule pure dal manuale per allungo, libbraggio vero al tuo allungo, compound, spine del legno e conversioni."
+    - tipo: calcolatori
+      testi: calcolatori
+
+- id: sicurezza
+  menu: "Sicurezza"
+  blocchi:
+    - tipo: intestazione
+      titolo: "🛡️ Sicurezza sul Campo e Normativa"
+      descrizione: "Il tiro con l'arco è uno degli sport con il tasso di infortuni più basso al mondo, ma SOLO perché queste regole non vengono mai violate."
+    - tipo: avviso
+      avviso: tiro_a_vuoto
+    - tipo: riquadro
+      sfondo: mutato
+      titolo: "⚖️ L’Arco e la Legge Italiana (Art. 585 C.P. e TULPS)"
+      testo: arco-e-legge
+    - tipo: titolo
+      testo: "Le Regole d'Oro di Comportamento"
+    - tipo: regole-sicurezza
+      fatti: regole-sicurezza
+      perche: "Perché è fondamentale:"
+      perche_predefinito: "Sicurezza personale e di chi ti circonda"
+
+- id: quaderno
+  menu: "Quaderno"
+  blocchi:
+    - tipo: intestazione
+      titolo: "📒 Il Mio Quaderno di Tiro"
+      descrizione: "I tuoi dati biometrici e le note sulla tua attrezzatura. I dati rimangono **esclusivamente salvati sul tuo dispositivo** (in localStorage) e non vengono mai inviati a server esterni."
+    - tipo: quaderno
+      testi: quaderno
+
+- id: fonti
+  menu: "Fonti"
+  blocchi:
+    - tipo: intestazione
+      titolo: "📚 Fonti Verificate e Glossario"
+      descrizione: "Archetipo si fonda su dati rigorosi, verificati e tracciabili. Ogni dato o regola dell'applicazione cita la sua fonte primaria."
+    - tipo: glossario
+      fatti: glossario
+      titolo: "📖 Glossario Tecnico Italiano / Inglese"
+    - tipo: elenco-fonti
+      fatti: fonti
+      titolo: "Tutte le Fonti Verificate ({{conta:fonti}})"
+      etichette:
+        autore: "Autore / Organizzazione:"
+        tipo: "Tipo di fonte:"
+        verificato: "Verificato:"
+        anno_mancante: "n.d."
+    - tipo: riquadro
+      sfondo: mutato
+      titolo: "🛡️ Privacy e Licenza"
+      livello: 3
+      paragrafi:
+        - "**Privacy assoluta:** Archetipo non usa cookie di tracciamento, non include script esterni, non raccoglie dati personali e rispetta una Content Security Policy (CSP) restrittiva. Funziona al 100% offline."
+        - "**Licenza:** Codice sorgente rilasciato sotto Licenza Open Source **MIT**. I testi e i contenuti didattici originali sono rilasciati sotto licenza **Creative Commons CC BY-SA 4.0**."
+    - tipo: testo
+      stile: piccolo
+      inline: "Versione dei contenuti: {{$versione}}"

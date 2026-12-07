@@ -1,0 +1,84 @@
+id: "flusso-riconosci-arco"
+titolo: "Riconosci il tuo arco"
+in_una_riga: "Segui le domande per identificare il tipo di arco che hai davanti e scoprire cosa puoi farci."
+capitolo: "1.2"
+fonti:
+  - id: "world-archery-recurve-sheet"
+verificato: "2026-11"
+etichetta: "pratica"
+nodo_iniziale: "nodo-carrucole"
+nodi:
+  - id: "nodo-carrucole"
+    domanda: "L'arco ha carrucole o ruote eccentriche (cam) alle estremità dei flettenti, con cavi incrociati?"
+    dettagli: "Il meccanismo con ruote e cavi metallici o sintetici è inconfondibile."
+    opzioni:
+      - testo: "Sì, ha carrucole e cavi incrociati"
+        esito:
+          tipo: "Compound"
+          arco_id: "arco-compound"
+          consiglio: "È un compound. Si usa con sgancio meccanico, mirino con lente ed è ammesso in targa, campagna e 3D (mai nel run archery)."
+      - testo: "No, ha solo una corda tesa tra i due puntali senza ruote"
+        nodo_successivo: "nodo-yumi"
+
+  - id: "nodo-yumi"
+    domanda: "L'arco è lungo più di 2 metri, asimmetrico con l'impugnatura posta molto in basso?"
+    dettagli: "Tipico arco giapponese in bambù con flettente superiore lungo il doppio di quello inferiore."
+    opzioni:
+      - testo: "Sì, è lunghissimo e asimmetrico in bambù"
+        esito:
+          tipo: "Yumi (Arco giapponese)"
+          arco_id: "arco-yumi"
+          consiglio: "È uno Yumi tradizionale giapponese. Si utilizza nell'arte marziale del Kyudo."
+      - testo: "No, è simmetrico e di proporzioni convenzionali"
+        nodo_successivo: "nodo-smontabile"
+
+  - id: "nodo-smontabile"
+    domanda: "L'arco si smonta in tre parti (un corpo centrale/riser e due flettenti separati)?"
+    dettagli: "I take-down hanno flettenti che si infilano o si avvitano nel riser centrale."
+    opzioni:
+      - testo: "Sì, si smonta in tre pezzi"
+        nodo_successivo: "nodo-materiale-riser"
+      - testo: "No, è un unico pezzo continuo non smontabile"
+        nodo_successivo: "nodo-forma-corda"
+
+  - id: "nodo-materiale-riser"
+    domanda: "Il riser centrale dell'arco smontabile è di metallo (alluminio/magnesio/carbonio) o di legno?"
+    dettagli: "Il materiale dell'impugnatura decide la divisione sportiva in cui può gareggiare."
+    opzioni:
+      - testo: "Metallo (o carbonio moderno) con attacchi per mirino e stabilizzatori"
+        esito:
+          tipo: "Ricurvo take-down (Olimpico o Arco Nudo)"
+          arco_id: "arco-ricurvo-olimpico"
+          consiglio: "È l'arco più versatile in assoluto. Con mirino e stabilizzatori gareggia nell'Olimpico; spogliato di tutto gareggia nell'Arco Nudo (targa, campagna, 3D)."
+      - testo: "Legno massello o laminato"
+        esito:
+          tipo: "Ricurvo tradizionale take-down"
+          arco_id: "arco-ricurvo-tradizionale"
+          consiglio: "Può gareggiare nell'Istintivo (3D e campagna) o nell'Arco Nudo se passa la prova dell'anello da 12,2 cm."
+
+  - id: "nodo-forma-corda"
+    domanda: "Con la corda montata, l'arco forma una 'D' e la corda tocca l'arco SOLO alle due punte estreme?"
+    dettagli: "Nei longbow e archi dritti la corda non tocca i flettenti se non sui puntali."
+    opzioni:
+      - testo: "Sì, la corda tocca solo i puntali e l'arco è dritto e lungo (almeno 150 cm)"
+        esito:
+          tipo: "Longbow"
+          arco_id: "arco-longbow"
+          consiglio: "È un Longbow. Nelle gare FITArco 3D e campagna gareggia con classifica propria usando esclusivamente frecce di legno con piume naturali."
+      - testo: "No, le punte sono piegate in avanti e la corda vi poggia sopra per alcuni centimetri"
+        nodo_successivo: "nodo-puntali-rigidi"
+
+  - id: "nodo-puntali-rigidi"
+    domanda: "L'arco è molto corto, riflesso, con estremità rigide di legno (siyah) piegate in avanti?"
+    dettagli: "Tipico degli archi storici orientali per il tiro a cavallo (turco, mongolo, ungherese)."
+    opzioni:
+      - testo: "Sì, è corto con siyah rigidi e pronunciati"
+        esito:
+          tipo: "Arco da cavallo / orientale"
+          arco_id: "arco-cavallo"
+          consiglio: "È un arco da cavallo (horsebow). Perfetto per rievocazione storica, tiro a cavallo o come arco nudo (previa verifica con un giudice)."
+      - testo: "No, è un classico ricurvo monopezzo in legno con flettenti armonici"
+        esito:
+          tipo: "Ricurvo tradizionale monopezzo"
+          arco_id: "arco-ricurvo-tradizionale"
+          consiglio: "È un ricurvo tradizionale monopezzo. Ideale per la divisione Istintivo nel tiro 3D e nei percorsi di caccia simulata FIARC."

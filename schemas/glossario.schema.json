@@ -1,0 +1,19 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema Glossario",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "termine_it", "termine_en", "definizione", "capitolo", "fonti", "verificato", "etichetta"],
+    "properties": {
+      "id": { "type": "string" },
+      "termine_it": { "type": "string" },
+      "termine_en": { "type": "string" },
+      "definizione": { "type": "string" },
+      "capitolo": { "type": "string" },
+      "fonti": { "$ref": "comune#/definitions/fonti" },
+      "verificato": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$" },
+      "etichetta": { "$ref": "comune#/definitions/etichetta" }
+    }
+  }
+}

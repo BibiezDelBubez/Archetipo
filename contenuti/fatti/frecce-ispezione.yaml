@@ -1,0 +1,10 @@
+- id: "frecce-ispezione"
+  test_flessione_carbonio: "Flettere delicatamente l'asta ruotandola lontano dal corpo: se scricchiola, è rotta da buttare."
+  test_torsione_carbonio: "Torcere delicatamente le due estremità in sensi opposti: non deve cedere o sfaldarsi."
+  rotolamento_alluminio: "Far rotolare l'asta su tavolo piano: se traballa, è piegata."
+  cocche_danneggiate: "Una cocca con fessure o crepe porta a un rilascio a vuoto (dry fire) con rottura dell'arco."
+  capitolo: "2.7"
+  fonti:
+    - id: "easton-safety-warning"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema Misure",
+  "type": "object",
+  "required": ["parametri", "meta"],
+  "properties": {
+    "parametri": { "type": "object" },
+    "meta": {
+      "type": "object",
+      "required": ["fonti", "verificato", "etichetta", "capitolo"]
+    }
+  }
+}

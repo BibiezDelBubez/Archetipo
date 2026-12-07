@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema generico di un elenco di voci",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "fonti": {
+        "$ref": "comune#/definitions/fonti"
+      },
+      "etichetta": {
+        "$ref": "comune#/definitions/etichetta"
+      },
+      "verificato": {
+        "$ref": "comune#/definitions/verificato"
+      }
+    }
+  }
+}

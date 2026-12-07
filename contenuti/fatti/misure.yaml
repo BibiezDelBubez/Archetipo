@@ -1,0 +1,133 @@
+parametri:
+  conversione:
+    cm_per_pollice: 2.54
+    kg_per_libbra: 0.45359237
+    grammi_per_grano: 0.06479891
+  allungo:
+    divisore_apertura_braccia: 2.5
+    offset_amo_pollici: 1.75
+    limiti_input_allungo_pollici:
+      min: 15
+      max: 34
+    limiti_input_apertura_cm:
+      min: 100
+      max: 230
+  lunghezza_arco:
+    offset_formula_pollici: 40
+    fonti:
+      - id: "lancaster-recurve-size"
+    tabella_allungo_lunghezza:
+      - min_allungo: 22
+        max_allungo: 24
+        lunghezza_consigliata: "62\""
+        lunghezza_min_pollici: 62
+        lunghezza_max_pollici: 62
+      - min_allungo: 24
+        max_allungo: 26
+        lunghezza_consigliata: "64-66\""
+        lunghezza_min_pollici: 64
+        lunghezza_max_pollici: 66
+      - min_allungo: 26
+        max_allungo: 28
+        lunghezza_consigliata: "66-68\""
+        lunghezza_min_pollici: 66
+        lunghezza_max_pollici: 68
+      - min_allungo: 28
+        max_allungo: 30
+        lunghezza_consigliata: "68-70\""
+        lunghezza_min_pollici: 68
+        lunghezza_max_pollici: 70
+      - min_allungo: 31
+        max_allungo: 33
+        lunghezza_consigliata: "70-72\""
+        lunghezza_min_pollici: 70
+        lunghezza_max_pollici: 72
+      - min_allungo: 33
+        max_allungo: 36
+        lunghezza_consigliata: "75\""
+        lunghezza_min_pollici: 75
+        lunghezza_max_pollici: 75
+    riser_flettenti:
+      fonti:
+        - id: "lancaster-draw-weight-adjust"
+      riser_23:
+        S: 64
+        M: 66
+        L: 68
+      riser_25:
+        S: 66
+        M: 68
+        L: 70
+      riser_27:
+        S: 68
+        M: 70
+        L: 72
+  libbraggio:
+    allungo_riferimento_amo_pollici: 28
+    variazione_libbre_per_pollice_min: 2
+    variazione_libbre_per_pollice_max: 3
+    variazione_riser_23_pollici: 2
+    fonti:
+      - id: "lancaster-draw-weight"
+    lettura_scritte:
+      fonti:
+        - id: "improve-archery-numbers"
+    test_40_secondi:
+      fonti:
+        - id: "improve-archery-test"
+    limiti_input_libbre:
+      min: 5
+      max: 80
+    consigli_partenza:
+      fonti:
+        - id: "archery360-draw-weight"
+      donne_adulte:
+        min: 20
+        max: 26
+      uomini_adulti:
+        min: 22
+        max: 30
+      ragazze:
+        min: 18
+        max: 22
+      ragazzi:
+        min: 20
+        max: 24
+      generale_adulti_world_archery:
+        min: 18
+        max: 32
+  compound:
+    massimo_regolamentare_libbre: 60
+    correzione_punta_libbre_per_25grani: 3
+    punta_riferimento_grani: 100
+    correzione_brace_sotto_6_5_libbre: 5
+    correzione_rilascio_dita_libbre: 5
+  spine_legno:
+    lunghezza_base_pollici: 28
+    punta_base_grani: 125
+    variazione_per_pollice_libbre: 5
+    variazione_per_25_grani_min_libbre: 3
+    variazione_per_25_grani_max_libbre: 5
+    correzione_finestra:
+      selfbow_inglese:
+        min: 0
+        max: 5
+        descrizione: "Nessuna o quasi (la freccia passa molto di lato)"
+      longbow_moderno:
+        min: 5
+        max: 10
+        descrizione: "Tagliata vicino al centro"
+      ricurvo_tradizionale:
+        min: 10
+        max: 15
+        descrizione: "Tagliata al centro"
+  foc:
+    intervallo_ideale_targa_min: 7
+    intervallo_ideale_targa_max: 15
+
+meta:
+  fonti:
+    - id: "world-archery-recurve-101"
+  verificato: "2026-11"
+  etichetta: "pratica"
+  capitolo: "10"

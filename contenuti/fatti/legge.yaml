@@ -1,0 +1,14 @@
+- id: "legge-arco"
+  trasporto_in_auto:
+    regola: "L'arco è un attrezzo sportivo di libera vendita ma idoneo a recare offesa. Il trasporto in automobile è consentito solo con GIUSTIFICATO MOTIVO (es. recarsi al campo o a una gara)."
+    precauzioni: "Arco smontato o senza corda, riposto nella custodia chiusa nel bagagliaio dell'auto, con le frecce in faretra o scatola separata. Portare sempre con sé la tessera federale o del club."
+    giurisprudenza: "Corte di Cassazione, ordinanza penale n. 28832/2025: confermata condanna per porto ingiustificato di arco in auto senza alcun collegamento temporale con la pratica sportiva."
+  giardino_privato:
+    regola: "Nessuna legge statale vieta espressamente il tiro nella propria proprietà, ma chi tira risponde civilmente (art. 2043 e 2050 c.c.) e penalmente (art. 674 c.p.) se una freccia supera il confine o cagiona danno."
+    avvertenza: "Molti regolamenti comunali di polizia urbana vietano il tiro con l'arco all'interno del centro abitato."
+  clausola_legale: "Le presenti informazioni hanno scopo puramente divulgativo e NON costituiscono in alcun modo consulenza legale."
+  capitolo: "2.2"
+  fonti:
+    - id: "cassazione-28832-2025"
+  verificato: "2026-11"
+  etichetta: "ufficiale"

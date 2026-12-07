@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Schema Archi",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "nome",
+      "nome_en",
+      "in_una_riga",
+      "materiale",
+      "forma",
+      "smontabile",
+      "meccanismo",
+      "come_riconoscerlo",
+      "divisioni_possibili",
+      "vantaggi",
+      "limiti",
+      "storia",
+      "capitolo",
+      "fonti",
+      "verificato",
+      "etichetta"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "nome": { "type": "string" },
+      "nome_en": { "type": "string" },
+      "in_una_riga": { "type": "string" },
+      "materiale": { "type": "string" },
+      "forma": { "type": "string" },
+      "smontabile": { "type": "boolean" },
+      "meccanismo": { "type": "string" },
+      "come_riconoscerlo": { "type": "string" },
+      "divisioni_possibili": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "vantaggi": { "type": "string" },
+      "limiti": { "type": "string" },
+      "storia": { "type": "string" },
+      "capitolo": { "type": "string" },
+      "fonti": { "$ref": "comune#/definitions/fonti" },
+      "verificato": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}$" },
+      "etichetta": { "$ref": "comune#/definitions/etichetta" }
+    }
+  }
+}
