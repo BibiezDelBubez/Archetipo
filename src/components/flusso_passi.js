@@ -1,5 +1,7 @@
 import { escapeHTML } from './escape.js';
 import { renderBadgeAttendibilita, renderPulsanteFonteDiVoce } from './etichetta.js';
+import { renderImmagine } from './immagine.js';
+import { immagineDellaVoce } from '../model/immagini.js';
 import { t } from '../model/interfaccia.js';
 
 /**
@@ -21,6 +23,7 @@ export function renderFlussoPasso(nomeFlusso, flusso, stato) {
   if (stato.esito) {
     const e = stato.esito;
     const fonte = renderPulsanteFonteDiVoce(flusso);
+    const immagineId = e.arco_id ? immagineDellaVoce('archi', e.arco_id) : null;
     return `
       <div class="flusso-box flusso-risultato" data-nodo-id="${escapeHTML(nodo.id)}">
         <div style="display:flex; justify-content:space-between; align-items:center;">
@@ -28,6 +31,7 @@ export function renderFlussoPasso(nomeFlusso, flusso, stato) {
           ${flusso.etichetta ? renderBadgeAttendibilita(flusso.etichetta) : ''}
         </div>
         <h3 class="flusso-domanda">${escapeHTML(e.tipo || t('flusso.conclusione'))}</h3>
+        ${immagineId ? renderImmagine(immagineId) : ''}
         ${e.consiglio ? `<div class="scheda-riga-rapida"><strong>${escapeHTML(t('flusso.consiglio'))}</strong> ${escapeHTML(e.consiglio)}</div>` : ''}
         <div style="display:flex; justify-content:space-between; align-items:center; margin-top:var(--spazio-4);">
           ${indietro}

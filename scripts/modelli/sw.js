@@ -11,7 +11,7 @@ const ASSETS_TO_CACHE = [
   './src/styles/variabili.css',
   './src/styles/base.css',
   './src/styles/componenti.css'
-];
+].concat("__IMMAGINI__");
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

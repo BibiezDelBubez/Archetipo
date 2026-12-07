@@ -26,6 +26,7 @@
     "additionalProperties": false,
     "properties": {
       "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "immagine": { "type": "string", "pattern": "^img-[a-z0-9-]+$" },
       "nome": { "type": "string" },
       "nome_en": { "type": "string" },
       "in_una_riga": { "type": "string" },

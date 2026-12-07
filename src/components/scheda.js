@@ -1,5 +1,6 @@
 import { escapeHTML } from './escape.js';
 import { renderBadgeAttendibilita, renderPulsanteFonteDiVoce } from './etichetta.js';
+import { renderImmagine } from './immagine.js';
 import { t } from '../model/interfaccia.js';
 
 /**
@@ -10,8 +11,9 @@ import { t } from '../model/interfaccia.js';
  * @param {string} [opzioni.inUnaRiga] sintesi essenziale
  * @param {Array<{etichetta: string, valore: string}>} [opzioni.dettagli] righe etichetta/valore (quelle senza valore si saltano)
  * @param {object} [opzioni.voce] la voce dei dati: ne legge etichetta di attendibilità, fonte e capitolo
+ * @param {string|null} [opzioni.immagineId] id di un'immagine del catalogo, mostrata in alto come miniatura
  */
-export function renderScheda({ titolo, titoloEn = '', inUnaRiga = '', dettagli = [], voce = null }) {
+export function renderScheda({ titolo, titoloEn = '', inUnaRiga = '', dettagli = [], voce = null, immagineId = null }) {
   const sottotitoloHtml = titoloEn ? `<div class="scheda-sottotitolo">(${escapeHTML(titoloEn)})</div>` : '';
   const badgeHtml = voce?.etichetta ? renderBadgeAttendibilita(voce.etichetta) : '';
   const fonteHtml = voce ? renderPulsanteFonteDiVoce(voce) : '';
@@ -35,6 +37,7 @@ export function renderScheda({ titolo, titoloEn = '', inUnaRiga = '', dettagli =
   // Chiusa mostra nome, "In una riga" ed etichetta; toccandola si apre con i dettagli e la fonte.
   const corpoAperto = dettagliHtml || fonteHtml;
   const testata = `
+      ${immagineId ? renderImmagine(immagineId) : ''}
       <header class="scheda-intestazione">
         <div>
           <h3 class="scheda-titolo">${escapeHTML(titolo)}</h3>

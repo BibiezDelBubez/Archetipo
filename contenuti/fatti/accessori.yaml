@@ -1,4 +1,5 @@
 - id: "parabraccio"
+  immagine: "img-parabraccio"
   nome: "Parabraccio"
   nome_en: "Arm guard"
   categoria: "protezione"
@@ -18,6 +19,7 @@
   etichetta: "ufficiale"
 
 - id: "patella"
+  immagine: "img-patella"
   nome: "Patella"
   nome_en: "Finger tab"
   categoria: "protezione"
@@ -37,6 +39,7 @@
   etichetta: "ufficiale"
 
 - id: "guantino"
+  immagine: "img-guantino"
   nome: "Guantino a tre dita"
   nome_en: "Shooting glove"
   categoria: "protezione"
@@ -56,6 +59,7 @@
   etichetta: "ufficiale"
 
 - id: "pettorina"
+  immagine: "img-pettorina"
   nome: "Pettorina (paraseno)"
   nome_en: "Chest guard"
   categoria: "protezione"
@@ -75,6 +79,7 @@
   etichetta: "ufficiale"
 
 - id: "carichino"
+  immagine: "img-carichino"
   nome: "Carichino (carica-archi)"
   nome_en: "Bow stringer"
   categoria: "accessorio-base"
@@ -94,6 +99,7 @@
   etichetta: "pratica"
 
 - id: "faretra"
+  immagine: "img-faretra"
   nome: "Faretra"
   nome_en: "Quiver"
   categoria: "accessorio-base"
@@ -113,6 +119,7 @@
   etichetta: "ufficiale"
 
 - id: "appoggiarco"
+  immagine: "img-appoggiarco"
   nome: "Appoggiarco (cavalletto)"
   nome_en: "Bow stand"
   categoria: "accessorio-base"
@@ -132,6 +139,7 @@
   etichetta: "pratica"
 
 - id: "mirino"
+  immagine: "img-mirino"
   nome: "Mirino"
   nome_en: "Sight"
   categoria: "accessorio-divisione"
@@ -151,6 +159,7 @@
   etichetta: "ufficiale"
 
 - id: "stabilizzatori"
+  immagine: "img-stabilizzatori"
   nome: "Stabilizzatori"
   nome_en: "Stabilisers"
   categoria: "accessorio-divisione"
@@ -170,6 +179,7 @@
   etichetta: "ufficiale"
 
 - id: "clicker"
+  immagine: "img-clicker"
   nome: "Clicker (segnalatore d'allungo)"
   nome_en: "Clicker"
   categoria: "accessorio-divisione"
@@ -189,6 +199,7 @@
   etichetta: "ufficiale"
 
 - id: "bottoncino"
+  immagine: "img-bottoncino"
   nome: "Bottoncino elastico (plunger / Berger button)"
   nome_en: "Plunger / Cushion plunger"
   categoria: "accessorio-divisione"
@@ -208,6 +219,7 @@
   etichetta: "ufficiale"
 
 - id: "pesi-riser"
+  immagine: "img-pesi-riser"
   nome: "Pesi per riser (arco nudo)"
   nome_en: "Barebow weights"
   categoria: "accessorio-divisione"
@@ -227,6 +239,7 @@
   etichetta: "ufficiale"
 
 - id: "sgancio-meccanico"
+  immagine: "img-sgancio-meccanico"
   nome: "Sgancio meccanico"
   nome_en: "Release aid"
   categoria: "accessorio-divisione"

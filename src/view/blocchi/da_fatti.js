@@ -20,7 +20,8 @@ function schede(b) {
         titoloEn: voce[b.titolo_en],
         inUnaRiga: voce[b.in_una_riga],
         dettagli: b.dettagli.map((d) => ({ etichetta: d.etichetta, valore: valoreDettaglio(voce[d.campo], d.unita) })),
-        voce
+        voce,
+        immagineId: b.immagine ? voce[b.immagine] : null
       })
     )
     .join('');

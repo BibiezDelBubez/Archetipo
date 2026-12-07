@@ -1,4 +1,5 @@
 - id: "arco-selfbow"
+  immagine: "img-arco-selfbow"
   nome: "Selfbow"
   nome_en: "Self bow"
   in_una_riga: "Un arco ricavato da un unico pezzo di legno naturale, senza strati incollati."
@@ -20,6 +21,7 @@
   etichetta: "ufficiale"
 
 - id: "arco-flatbow"
+  immagine: "img-arco-flatbow"
   nome: "Flatbow (arco piatto)"
   nome_en: "Flatbow"
   in_una_riga: "Un arco con flettenti larghi e piatti, molto più larghi che spessi."
@@ -42,6 +44,7 @@
   etichetta: "ufficiale"
 
 - id: "arco-longbow"
+  immagine: "img-arco-longbow"
   nome: "Longbow (arco lungo)"
   nome_en: "Longbow"
   in_una_riga: "Un arco lungo quanto l'arciere o di più, con profilo a D in cui la corda tocca solo i puntali."
@@ -63,6 +66,7 @@
   etichetta: "ufficiale"
 
 - id: "arco-ricurvo-tradizionale"
+  immagine: "img-arco-ricurvo-tradizionale"
   nome: "Ricurvo tradizionale"
   nome_en: "Traditional recurve"
   in_una_riga: "Un arco in legno con puntali curvati in avanti che poggiano sulla corda per qualche centimetro."
@@ -84,6 +88,7 @@
   etichetta: "ufficiale"
 
 - id: "arco-ricurvo-olimpico"
+  immagine: "img-arco-ricurvo-olimpico"
   nome: "Ricurvo take-down (olimpico / arco nudo ILF)"
   nome_en: "Take-down recurve (ILF)"
   in_una_riga: "L'arco moderno smontabile in tre pezzi: un riser rigido e due flettenti intercambiabili."
@@ -105,6 +110,7 @@
   etichetta: "ufficiale"
 
 - id: "arco-cavallo"
+  immagine: "img-arco-cavallo"
   nome: "Arco da cavallo / orientale"
   nome_en: "Horsebow / Asiatic composite"
   in_una_riga: "Arco corto, ricurvo e riflesso, storicamente composito, progettato per il tiro in sella."
@@ -125,6 +131,7 @@
   etichetta: "pratica"
 
 - id: "arco-yumi"
+  immagine: "img-arco-yumi"
   nome: "Yumi (arco giapponese)"
   nome_en: "Yumi"
   in_una_riga: "Arco asimmetrico giapponese lunghissimo (oltre 2 metri), con impugnatura posta a un terzo dal basso."
@@ -145,6 +152,7 @@
   etichetta: "ufficiale"
 
 - id: "arco-compound"
+  immagine: "img-arco-compound"
   nome: "Compound (arco a carrucole)"
   nome_en: "Compound bow"
   in_una_riga: "Arco tecnologico con carrucole eccentriche alle punte che riducono fino all'85% lo sforzo di tenuta."

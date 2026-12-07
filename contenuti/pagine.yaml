@@ -127,6 +127,8 @@
   non_qui: "le scritte sui flettenti e come riconoscere il tuo arco ([Che arco ho io?](#che-arco-ho)); le divisioni e le discipline ([Arco, divisione, disciplina](#divisioni))."
   capitolo: "1"
   blocchi:
+    - tipo: immagine
+      id: img-arco-anatomia
     - tipo: riquadro
       titolo: "🧩 Anatomia e parti fondamentali dell'arco"
       griglia:
@@ -142,6 +144,7 @@
       testo: "Tutti i {{conta:archi}} tipi di arco"
     - tipo: schede
       fatti: archi
+      immagine: immagine
       titolo: nome
       titolo_en: nome_en
       in_una_riga: in_una_riga
@@ -164,6 +167,8 @@
   blocchi:
     - tipo: titolo
       testo: "Le parti della freccia"
+    - tipo: immagine
+      id: img-freccia-parti
     - tipo: schede
       fatti: frecce-parti
       titolo: nome
@@ -202,6 +207,8 @@
       testo: "Riconosci il tuo arco"
     - tipo: flusso
       flusso: riconosci-arco
+    - tipo: immagine
+      id: img-ilf-etichetta
     - tipo: riquadro
       bordo: blu
       titolo: "📖 Come decifrare le scritte sui flettenti ILF"
@@ -271,6 +278,10 @@
           testo: "Cerchi colorati: Giallo (10-9), Rosso (8-7), Blu (6-5), Nero (4-3), Bianco (2-1). Se la freccia tocca anche di un millimetro la linea divisoria, si assegna il punteggio maggiore."
         - titolo: "Sagome Tridimensionali 3D (animali in gomma)"
           testo: "Sagome a grandezza naturale disposte nel sottobosco a distanze sconosciute. Zone di punteggio incise sul corpo: Spot (11/10 punti), Vital (8 punti), Body (5 punti)."
+    - tipo: immagine
+      id: img-bersaglio-tondo
+    - tipo: immagine
+      id: img-bersaglio-3d
     - tipo: titolo
       testo: "Tutte le discipline"
     - tipo: schede
@@ -381,6 +392,7 @@
   blocchi:
     - tipo: schede
       fatti: accessori
+      immagine: immagine
       titolo: nome
       titolo_en: nome_en
       in_una_riga: in_una_riga

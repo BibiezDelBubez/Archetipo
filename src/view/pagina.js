@@ -9,6 +9,7 @@ import { BLOCCHI_QUADERNO } from './blocchi/quaderno.js';
 import { BLOCCHI_CALCOLATORI } from './blocchi/calcolatori.js';
 import { BLOCCHI_FLUSSO } from './blocchi/flusso.js';
 import { BLOCCHI_NAVIGAZIONE } from './blocchi/navigazione.js';
+import { BLOCCHI_IMMAGINE } from './blocchi/immagine.js';
 import { renderTestata, renderStriscia, renderPiede } from './cornice.js';
 
 /** Un blocco che ne contiene altri, chiuso finché non si tocca il titolo: serve per le parti avanzate di una pagina. */
@@ -31,6 +32,7 @@ export const BLOCCHI = {
   ...BLOCCHI_CALCOLATORI,
   ...BLOCCHI_FLUSSO,
   ...BLOCCHI_NAVIGAZIONE,
+  ...BLOCCHI_IMMAGINE,
   approfondisci
 };
 

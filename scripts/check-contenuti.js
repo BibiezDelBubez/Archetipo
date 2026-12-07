@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { leggiContenuti, vociConGaranzie, mesiDa } from './lib/contenuti.js';
+import { usiDelleImmagini } from './lib/coerenza.js';
 import { BLOCCHI } from '../src/view/pagina.js';
 
 /**
@@ -194,6 +195,9 @@ const segnati = [];
     for (const [k, v] of Object.entries(nodo)) cerca(v, file, nodo.id ?? id);
   }
 })({ ...contenuti.fatti, ...contenuti.flussi }, '');
+// Le immagini ancora senza file: l'elenco di lavoro per chi le cerca o le disegna
+const usiImmagini = usiDelleImmagini(contenuti);
+const immaginiVuote = contenuti.fatti.immagini.filter((i) => !i.file);
 const elenco = (voci, riga) => (voci.length ? voci.map(riga).join('\n') : '_Nessuna._');
 const righe = [
   '# Cose non trovate e dati da verificare',
@@ -215,11 +219,19 @@ const righe = [
   '## 4. Fonti senza riferimento preciso (`dove`: articolo, pagina o paragrafo)',
   '',
   elenco([...senzaDove], ([file, n]) => `- \`${file}\`: ${n} voci`),
+  '',
+  `## 5. Immagini ancora da trovare (${immaginiVuote.length} su ${contenuti.fatti.immagini.length})`,
+  '',
+  '| Id | Dove | Cosa deve mostrare | Formato (in ordine di preferenza) | Proporzioni | Larghezza |',
+  '|---|---|---|---|---|---|',
+  ...immaginiVuote.map(
+    (i) => `| \`${i.id}\` | ${(usiImmagini.get(i.id) ?? ['(non usata)']).join('; ')} | ${i.cosa_mostra} | ${i.formati.join(', ')} | ${i.proporzioni} | ${i.larghezza_px} px |`
+  ),
   ''
 ];
 writeFileSync('COSE-NON-TROVATE.md', righe.join('\n'), 'utf-8');
 const totaleSenzaDove = [...senzaDove.values()].reduce((a, b) => a + b, 0);
-console.log(`COSE-NON-TROVATE.md generato: ${daVerificare.length} da verificare, ${vecchie.length} vecchie, ${segnati.length} con ⚠️, ${totaleSenzaDove} voci con fonti senza "dove".`);
+console.log(`COSE-NON-TROVATE.md generato: ${immaginiVuote.length} immagini da trovare, ${daVerificare.length} da verificare, ${vecchie.length} vecchie, ${segnati.length} con ⚠️, ${totaleSenzaDove} voci con fonti senza "dove".`);
 
 if (errori > 0) {
   console.error(`\nControllo contenuti FALLITO con ${errori} errore/i.`);

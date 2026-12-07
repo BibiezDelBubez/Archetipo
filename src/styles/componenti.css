@@ -665,3 +665,80 @@
 .porta-testo span {
   color: var(--colore-testo-mutato);
 }
+
+/* Immagini (contenuti/fatti/immagini.yaml): figura intera nei blocchi, miniatura sulle schede.
+   Il riquadro riserva lo spazio prima che l'immagine arrivi, così la pagina non salta.
+   Le proporzioni arrivano dal catalogo, nella variabile --rapporto. */
+.immagine {
+  margin: 0 auto var(--spazio-4);
+  max-width: 100%;
+}
+
+.immagine-grande {
+  max-width: 34rem;
+}
+
+.immagine-miniatura {
+  margin: 0;
+  width: 100%;
+}
+
+.immagine-file {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background-color: var(--colore-sfondo-mutato);
+  border-radius: var(--raggio-md);
+}
+
+.immagine-grande .immagine-file,
+.immagine-grande .immagine-cornice {
+  aspect-ratio: var(--rapporto);
+}
+
+/* Sulle schede tutte le miniature hanno la stessa altezza, qualunque siano le proporzioni dell'immagine */
+.immagine-miniatura .immagine-file,
+.immagine-miniatura .immagine-cornice {
+  height: 9rem;
+}
+
+.immagine-didascalia {
+  margin-top: var(--spazio-1);
+  font-size: var(--testo-xs);
+  color: var(--colore-testo-mutato);
+}
+
+.immagine-credito a {
+  color: inherit;
+}
+
+/* Il segnaposto: un riquadro tratteggiato che dice cosa deve mostrare l'immagine */
+.immagine-cornice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spazio-2);
+  padding: var(--spazio-3);
+  border: var(--bordo-medio) dashed var(--colore-bordo);
+  border-radius: var(--raggio-md);
+  background-color: var(--colore-sfondo-mutato);
+  color: var(--colore-testo-mutato);
+  font-size: var(--testo-sm);
+  text-align: center;
+  overflow: hidden;
+}
+
+.immagine-icona {
+  font-size: var(--testo-2xl);
+}
+
+.immagine-miniatura .immagine-cornice {
+  padding: var(--spazio-2);
+  font-size: var(--testo-xs);
+}
+
+.immagine-miniatura .immagine-icona {
+  font-size: var(--testo-lg);
+}

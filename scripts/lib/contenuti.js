@@ -15,6 +15,8 @@ import { join, relative } from 'node:path';
 import YAML from 'yaml';
 
 export const CARTELLA = 'contenuti';
+/** Dove stanno i file delle immagini (il catalogo è contenuti/fatti/immagini.yaml). */
+export const CARTELLA_IMMAGINI = join('public', 'immagini');
 
 const leggiYaml = (percorso) => YAML.parse(readFileSync(percorso, 'utf-8'));
 
@@ -39,6 +41,12 @@ function elencaFile(cartella, estensioni) {
 
 function leggiCartellaYaml(cartella) {
   return Object.fromEntries(elencaFile(cartella, ['.yaml', '.yml']).map(({ nome, percorso }) => [nome, leggiYaml(percorso)]));
+}
+
+/** I nomi dei file immagine presenti in public/immagini/ (senza i file nascosti, come .gitkeep). */
+export function fileImmagini(radice = process.cwd()) {
+  const cartella = join(radice, CARTELLA_IMMAGINI);
+  return existsSync(cartella) ? readdirSync(cartella).filter((n) => !n.startsWith('.')).sort() : [];
 }
 
 /** Elenco dei file di una sezione (serve ai controlli per dire "in quale file"). */

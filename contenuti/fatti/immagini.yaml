@@ -1,0 +1,219 @@
+# Catalogo delle immagini. I file stanno in public/immagini/.
+# - Una voce senza `file` è un segnaposto: l'app mostra il riquadro "qui va: cosa_mostra" con le stesse proporzioni dell'immagine vera.
+# - Per sostituire un'immagine: stesso nome di file in public/immagini/, oppure un altro nome in `file`.
+# - `uso`: grande (figura a tutta colonna) o miniatura (sulla scheda). `formati`: in ordine di preferenza; `proporzioni` e `larghezza_px`: quelle ideali.
+# - `alt` è sempre obbligatorio. Un file preso da fuori porta `credito` (autore, licenza, url); un file fatto dall'autore porta `propria: true`.
+# - Le immagini grandi si usano col blocco `immagine` di pagine.yaml; le miniature col campo `immagine` delle voci di fatti/archi e fatti/accessori.
+
+- id: "img-arco-anatomia"
+  cosa_mostra: "Un arco ricurvo take-down visto di lato, con le parti indicate da frecce: riser (impugnatura), flettenti, puntali, corda, punto d'incocco, altezza brace"
+  alt: "Disegno di un arco ricurvo visto di lato, con indicati riser, flettenti, corda, punto d'incocco e altezza brace"
+  didascalia: "Le parti di un arco ricurvo."
+  uso: "grande"
+  formati: ["svg", "webp"]
+  proporzioni: "1:1"
+  larghezza_px: 1000
+
+- id: "img-freccia-parti"
+  cosa_mostra: "Una freccia in orizzontale, con le quattro parti indicate: punta, asta, impennaggio, cocca"
+  alt: "Disegno di una freccia con indicate punta, asta, impennaggio e cocca"
+  didascalia: "Le quattro parti della freccia."
+  uso: "grande"
+  formati: ["svg", "webp"]
+  proporzioni: "16:9"
+  larghezza_px: 1200
+
+- id: "img-ilf-etichetta"
+  cosa_mostra: "La scritta stampata sul flettente (per esempio 25H 68 24#) con ogni elemento indicato: altezza del riser, lunghezza, libbraggio"
+  alt: "Foto o disegno di un flettente con la scritta ILF e le sue parti spiegate: altezza del riser, lunghezza dell'arco, libbraggio"
+  didascalia: "Come si legge la scritta sul flettente."
+  uso: "grande"
+  formati: ["svg", "webp"]
+  proporzioni: "3:1"
+  larghezza_px: 1200
+
+- id: "img-bersaglio-tondo"
+  cosa_mostra: "La visuale tonda da targa, con i dieci anelli concentrici e i colori giallo, rosso, blu, nero, bianco"
+  alt: "La visuale tonda da targa: dieci anelli concentrici, dal giallo al centro al bianco all'esterno"
+  didascalia: "La visuale da targa."
+  uso: "grande"
+  formati: ["svg", "webp"]
+  proporzioni: "1:1"
+  larghezza_px: 800
+
+- id: "img-bersaglio-3d"
+  cosa_mostra: "Una sagoma 3D di animale in gomma, con le zone di punteggio indicate"
+  alt: "Una sagoma tridimensionale di animale, con le zone di punteggio indicate"
+  didascalia: "Una sagoma 3D e le sue zone di punteggio."
+  uso: "grande"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 1200
+
+- id: "img-arco-selfbow"
+  cosa_mostra: "Foto o disegno di un selfbow: arco ricavato da un unico pezzo di legno, senza giunzioni, dritto o con leggera curva"
+  alt: "Un selfbow, arco di un solo pezzo di legno"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-arco-flatbow"
+  cosa_mostra: "Foto o disegno di un flatbow: arco dal flettente largo e piatto, in sezione sottile, con impugnatura rigida"
+  alt: "Un flatbow, arco dai flettenti larghi e piatti"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-arco-longbow"
+  cosa_mostra: "Foto o disegno di un longbow: arco lungo e dritto, che con la corda montata forma una D e la corda tocca solo i puntali"
+  alt: "Un longbow, arco lungo e dritto"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-arco-ricurvo-tradizionale"
+  cosa_mostra: "Foto o disegno di un ricurvo tradizionale: arco con le punte piegate in avanti, in legno, anche smontabile"
+  alt: "Un arco ricurvo tradizionale in legno"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-arco-ricurvo-olimpico"
+  cosa_mostra: "Foto o disegno di un ricurvo take-down moderno: riser in metallo con attacchi per mirino e stabilizzatori, due flettenti avvitati"
+  alt: "Un arco ricurvo take-down con riser in metallo, mirino e stabilizzatori"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-arco-cavallo"
+  cosa_mostra: "Foto o disegno di un arco da cavallo orientale: piccolo, molto ricurvo, con le estremità piegate"
+  alt: "Un arco da cavallo orientale, piccolo e molto ricurvo"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-arco-yumi"
+  cosa_mostra: "Foto o disegno di uno yumi giapponese: lunghissimo e asimmetrico, con l'impugnatura molto in basso"
+  alt: "Uno yumi, arco giapponese lungo e asimmetrico"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-arco-compound"
+  cosa_mostra: "Foto o disegno di un compound: arco con carrucole alle estremità dei flettenti e cavi incrociati"
+  alt: "Un arco compound con carrucole e cavi"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-parabraccio"
+  cosa_mostra: "Foto o disegno di un parabraccio allacciato all'avambraccio"
+  alt: "Un parabraccio"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-patella"
+  cosa_mostra: "Foto o disegno di una patella (finger tab) di cuoio con mensolina e separatore"
+  alt: "Una patella per le dita"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-guantino"
+  cosa_mostra: "Foto o disegno di un guantino a tre dita"
+  alt: "Un guantino a tre dita"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-pettorina"
+  cosa_mostra: "Foto o disegno di una pettorina (paraseno)"
+  alt: "Una pettorina"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-carichino"
+  cosa_mostra: "Foto o disegno di un carichino (carica-archi), con l'arco montato per tendere la corda"
+  alt: "Un carichino per montare le corde"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-faretra"
+  cosa_mostra: "Foto o disegno di una faretra (da cintura o da schiena) con alcune frecce"
+  alt: "Una faretra con le frecce"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-appoggiarco"
+  cosa_mostra: "Foto o disegno di un appoggiarco (cavalletto) con l'arco appoggiato"
+  alt: "Un appoggiarco"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-mirino"
+  cosa_mostra: "Foto o disegno di un mirino montato sul riser, con lente e regolazioni"
+  alt: "Un mirino"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-stabilizzatori"
+  cosa_mostra: "Foto o disegno di gli stabilizzatori (lunghi e laterali) montati sul riser"
+  alt: "Gli stabilizzatori montati sull'arco"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-clicker"
+  cosa_mostra: "Foto o disegno di un clicker (segnalatore d'allungo) sulla finestra dell'arco"
+  alt: "Un clicker"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-bottoncino"
+  cosa_mostra: "Foto o disegno di un bottoncino elastico (plunger) sul riser"
+  alt: "Un bottoncino elastico"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-pesi-riser"
+  cosa_mostra: "Foto o disegno di i pesi montati sul riser di un arco nudo"
+  alt: "Pesi per riser"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640
+
+- id: "img-sgancio-meccanico"
+  cosa_mostra: "Foto o disegno di uno sgancio meccanico, a polso e a mano"
+  alt: "Uno sgancio meccanico"
+  uso: "miniatura"
+  formati: ["svg", "webp"]
+  proporzioni: "4:3"
+  larghezza_px: 640

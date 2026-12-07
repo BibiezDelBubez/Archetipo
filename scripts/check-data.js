@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import Ajv from 'ajv';
 import addFormats from 'ajv-formats';
 import { leggiContenuti } from './lib/contenuti.js';
-import { idDuplicati, fontiNonCoerenti, matriceIncompleta, riferimentiArchi, dateVecchie } from './lib/coerenza.js';
+import { idDuplicati, fontiNonCoerenti, matriceIncompleta, riferimentiArchi, riferimentiImmagini, dateVecchie } from './lib/coerenza.js';
 
 /**
  * Controllo dei contenuti strutturati: schemi e coerenza (scripts/lib/coerenza.js).
@@ -52,7 +52,7 @@ for (const sezione of ['fatti', 'flussi']) {
 valida('.', 'pagine', contenuti.pagine, JSON.parse(readFileSync(join(SCHEMI, 'pagine.schema.json'), 'utf-8')));
 
 // 2. Coerenza tra i contenuti: id univoci, fonti, matrice completa, riferimenti tra file
-for (const controllo of [idDuplicati, fontiNonCoerenti, matriceIncompleta, riferimentiArchi]) {
+for (const controllo of [idDuplicati, fontiNonCoerenti, matriceIncompleta, riferimentiArchi, riferimentiImmagini]) {
   for (const problema of controllo(contenuti)) errore(problema);
 }
 
