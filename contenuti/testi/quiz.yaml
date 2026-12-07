@@ -1,6 +1,5 @@
-# Testi della pagina Quiz. Le domande e i profili sono in contenuti/flussi/quiz.yaml.
-titolo: "Che strada fa per me? (Il quiz)"
-descrizione: "Rispondi a {{conta:quiz}} brevi domande su carattere, tempo, preferenza di budget e strutture vicine per scoprire il tuo punto di partenza ideale."
+# Testi del quiz. Le domande e i profili sono in contenuti/flussi/quiz.yaml.
+# Il titolo e la riga di presentazione della pagina sono in contenuti/pagine.yaml.
 avanzamento: "Domanda {{$numero}} di {{$totale}}"
 completato: "{{$percentuale}}% completato"
 precedente: "← Domanda precedente"
@@ -16,3 +15,4 @@ esito:
   nota: "Puoi iniziare con qualsiasi arco scuola in una società sportiva: il tuo stile personale si affinerà con le prime frecce e i consigli dell'istruttore."
   ricomincia: "↺ Ricomincia il quiz"
   vai_al_percorso: "Vai al percorso pratico (misure e arco) →"
+  pagina_successiva: "misure"

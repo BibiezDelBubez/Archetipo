@@ -122,12 +122,30 @@ button, input, select, textarea {
   color: var(--colore-rosso);
 }
 
-.menu-desktop {
+.scudo-sicurezza {
+  margin-left: auto;
+  margin-right: var(--spazio-3);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spazio-1);
+  min-height: 2.75rem;
+  padding: var(--spazio-1) var(--spazio-3);
+  font-size: var(--testo-sm);
+  font-weight: var(--peso-medio);
+  color: var(--colore-rosso-scuro);
+  background-color: var(--colore-rosso-sfondo);
+  border-radius: var(--raggio-md);
+  text-decoration: none;
+}
+
+.scudo-sicurezza:hover {
+  text-decoration: none;
+}
+
+.barra-navigazione {
   display: flex;
   align-items: center;
   gap: var(--spazio-1);
-  overflow-x: auto;
-  padding-bottom: var(--spazio-1);
 }
 
 .nav-link {
@@ -153,6 +171,42 @@ button, input, select, textarea {
   color: var(--colore-testo-inverso);
   background-color: var(--colore-nero-bersaglio);
   text-decoration: none;
+}
+
+.nav-icona {
+  font-size: var(--testo-lg);
+  line-height: 1;
+}
+
+/* Telefono: la barra sta in basso, una voce per sezione, abbastanza grande per il dito */
+@media (max-width: 767px) {
+  .barra-navigazione {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: var(--z-indice-nav);
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    background-color: var(--colore-sfondo-superficie);
+    border-top: var(--bordo-sottile) solid var(--colore-bordo);
+    box-shadow: var(--ombra-sm);
+  }
+
+  .barra-navigazione .nav-link {
+    flex-direction: column;
+    justify-content: center;
+    min-height: var(--altezza-barra-inferiore);
+    padding: var(--spazio-1);
+    gap: 0;
+    font-size: var(--testo-xs);
+    border-radius: 0;
+  }
+
+  .pie-pagina {
+    padding-bottom: calc(var(--altezza-barra-inferiore) + var(--spazio-6));
+  }
 }
 
 /* Area di contenuto principale */

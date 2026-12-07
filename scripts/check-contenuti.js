@@ -24,26 +24,108 @@ const apri = (percorso) => percorso.split('.').reduce((n, pezzo) => n?.[pezzo], 
 
 // 1. Pagine e blocchi
 const collegamentiMarkdown = /\]\(#([a-z0-9-]+)\)/g;
+function controllaBlocco(pagina, b, i, prefisso = '') {
+  const dove = `pagina "${pagina.id}", ${prefisso}blocco ${i + 1} (${b.tipo})`;
+  if (!BLOCCHI[b.tipo]) errore(`${dove}: tipo di blocco sconosciuto`);
+  if (b.fatti && !contenuti.fatti[b.fatti]) errore(`${dove}: manca contenuti/fatti/${b.fatti}.yaml`);
+  if (b.flusso && !contenuti.flussi[b.flusso]) errore(`${dove}: manca contenuti/flussi/${b.flusso}.yaml`);
+  if (b.testi && !contenuti.testi[b.testi]) errore(`${dove}: manca il file in contenuti/testi/ (${b.testi})`);
+  if (b.tipo === 'riquadro' && b.testo && typeof contenuti.testi[b.testo] !== 'string') {
+    errore(`${dove}: manca contenuti/testi/${b.testo}.md`);
+  }
+  if (b.avviso && !contenuti.interfaccia.avvisi?.[b.avviso]) errore(`${dove}: avviso "${b.avviso}" non c'è in interfaccia.yaml`);
+  for (const c of [...(b.voci ?? []), ...(b.azioni ?? [])]) {
+    if (!idPagine.has(c.pagina)) errore(`${dove}: collegamento alla pagina "${c.pagina}", che non esiste`);
+  }
+  if (b.tipo === 'approfondisci') (b.blocchi ?? []).forEach((sub, j) => controllaBlocco(pagina, sub, j, `blocco ${i + 1} > `));
+}
 function controllaPagina(pagina) {
-  const dove = (b, i) => `pagina "${pagina.id}", blocco ${i + 1} (${b.tipo})`;
-  pagina.blocchi.forEach((b, i) => {
-    if (!BLOCCHI[b.tipo]) errore(`${dove(b, i)}: tipo di blocco sconosciuto`);
-    if (b.fatti && !contenuti.fatti[b.fatti]) errore(`${dove(b, i)}: manca contenuti/fatti/${b.fatti}.yaml`);
-    if (b.flusso && !contenuti.flussi[b.flusso]) errore(`${dove(b, i)}: manca contenuti/flussi/${b.flusso}.yaml`);
-    if (b.testi && !contenuti.testi[b.testi]) errore(`${dove(b, i)}: manca il file in contenuti/testi/ (${b.testi})`);
-    if (b.tipo === 'riquadro' && b.testo && typeof contenuti.testi[b.testo] !== 'string') {
-      errore(`${dove(b, i)}: manca contenuti/testi/${b.testo}.md`);
-    }
-    if (b.avviso && !contenuti.interfaccia.avvisi?.[b.avviso]) errore(`${dove(b, i)}: avviso "${b.avviso}" non c'è in interfaccia.yaml`);
-    for (const c of [...(b.voci ?? []), ...(b.azioni ?? [])]) {
-      if (!idPagine.has(c.pagina)) errore(`${dove(b, i)}: collegamento alla pagina "${c.pagina}", che non esiste`);
-    }
-  });
+  pagina.blocchi.forEach((b, i) => controllaBlocco(pagina, b, i));
   for (const m of JSON.stringify(pagina).matchAll(collegamentiMarkdown)) {
     if (!idPagine.has(m[1])) errore(`pagina "${pagina.id}": collegamento Markdown a "#${m[1]}", che non esiste`);
   }
 }
 contenuti.pagine.forEach(controllaPagina);
+for (const [nome, avviso] of Object.entries(contenuti.interfaccia.avvisi ?? {})) {
+  if (avviso.link && !idPagine.has(avviso.link.pagina)) errore(`avviso "${nome}": collegamento alla pagina "${avviso.link.pagina}", che non esiste`);
+}
+
+// 1b. Il percorso: le parti esistono, le pagine "prima" esistono e vengono prima, ogni pagina si raggiunge dalla barra o dal percorso
+const parti = contenuti.interfaccia.percorso?.parti ?? {};
+const barra = contenuti.interfaccia.guscio.barra;
+const posizione = new Map(contenuti.pagine.map((p, i) => [p.id, i]));
+for (const pagina of contenuti.pagine) {
+  if (pagina.parte && !parti[pagina.parte]) errore(`pagina "${pagina.id}": la parte "${pagina.parte}" non è in interfaccia.yaml (percorso.parti)`);
+  if (pagina.parte && pagina.sezione !== 'percorso') errore(`pagina "${pagina.id}": un passo del percorso ha sezione "percorso"`);
+  for (const prima of pagina.prima ?? []) {
+    const passo = contenuti.pagine.find((p) => p.id === prima);
+    if (!passo?.parte) errore(`pagina "${pagina.id}": "prima: ${prima}" non è un passo del percorso`);
+    else if (posizione.get(prima) >= posizione.get(pagina.id)) errore(`pagina "${pagina.id}": "prima: ${prima}" sta dopo di lei nel percorso`);
+  }
+}
+const sezioniDellaBarra = new Set(barra.map((v) => v.sezione));
+for (const v of barra) {
+  if (!idPagine.has(v.pagina)) errore(`barra: la voce "${v.testo}" porta alla pagina "${v.pagina}", che non esiste`);
+  if (contenuti.pagine.find((p) => p.id === v.pagina)?.sezione !== v.sezione) errore(`barra: la pagina "${v.pagina}" non è della sezione "${v.sezione}"`);
+}
+for (const pagina of contenuti.pagine) {
+  if (!sezioniDellaBarra.has(pagina.sezione)) errore(`pagina "${pagina.id}": la sezione "${pagina.sezione}" non ha una voce nella barra (guscio.barra)`);
+}
+if (!idPagine.has(contenuti.interfaccia.guscio.sicurezza.pagina)) errore('guscio.sicurezza: la pagina non esiste');
+// Una pagina senza collegamenti in arrivo non la trova nessuno: si cerca da home e barra, seguendo i collegamenti dei blocchi
+const collegamentiDi = (pagina) => {
+  const trovati = new Set();
+  const cerca = (nodo) => {
+    if (typeof nodo === 'string') for (const m of nodo.matchAll(collegamentiMarkdown)) trovati.add(m[1]);
+    else if (Array.isArray(nodo)) nodo.forEach(cerca);
+    else if (nodo && typeof nodo === 'object') {
+      if (typeof nodo.pagina === 'string') trovati.add(nodo.pagina);
+      if (nodo.avviso) {
+        const l = contenuti.interfaccia.avvisi?.[nodo.avviso]?.link;
+        if (l) trovati.add(l.pagina);
+      }
+      Object.values(nodo).forEach(cerca);
+    }
+  };
+  cerca(pagina.blocchi);
+  cerca(pagina.non_qui);
+  return trovati;
+};
+const raggiunte = new Set([contenuti.pagine[0].id, ...barra.map((v) => v.pagina)]);
+const passi = contenuti.pagine.filter((p) => p.parte).map((p) => p.id);
+// Il percorso (mappa, piede dei passi) porta a ogni passo
+for (const id of passi) raggiunte.add(id);
+for (let cambiato = true; cambiato; ) {
+  cambiato = false;
+  for (const pagina of contenuti.pagine.filter((p) => raggiunte.has(p.id))) {
+    for (const id of collegamentiDi(pagina)) if (idPagine.has(id) && !raggiunte.has(id)) { raggiunte.add(id); cambiato = true; }
+  }
+}
+for (const pagina of contenuti.pagine) if (!raggiunte.has(pagina.id)) errore(`pagina "${pagina.id}": nessuna pagina porta fin qui`);
+
+// 1c. Ogni dato scritto si vede da qualche parte: un file di fatti o di flussi che nessuna pagina mostra e nessun codice legge è un dato perso
+const usati = new Set();
+const cercaBlocchi = (nodo) => {
+  if (Array.isArray(nodo)) return nodo.forEach(cercaBlocchi);
+  if (nodo && typeof nodo === 'object') {
+    for (const chiave of ['fatti', 'flusso']) if (typeof nodo[chiave] === 'string') usati.add(`${chiave === 'fatti' ? 'fatti' : 'flussi'}/${nodo[chiave]}`);
+    Object.values(nodo).forEach(cercaBlocchi);
+  }
+};
+contenuti.pagine.forEach((p) => cercaBlocchi(p.blocchi));
+const MODELLO = readdirSync('src/model').filter((f) => f.endsWith('.js') && f !== 'dati_bundle.js').map((f) => readFileSync(join('src/model', f), 'utf-8')).join('\n');
+for (const m of MODELLO.matchAll(/\b(fatti|flusso)\(\s*'([\w-]+)'/g)) usati.add(`${m[1] === 'fatti' ? 'fatti' : 'flussi'}/${m[2]}`);
+for (const m of JSON.stringify(contenuti.pagine).matchAll(/\{\{\s*(?:conta:)?([\w-]+)[.}]/g)) usati.add(`fatti/${m[1]}`); // segnaposto: misure, classi…
+// Due file che oggi nessuna pagina mostra, già noti: si risolvono con le correzioni dei contenuti (fase 2), poi si tolgono da qui
+const NOTI_NON_MOSTRATI = new Map([
+  ['fatti/legge', 'la pagina Sicurezza mostra arco-e-legge.md; i due testi vanno riuniti nella correzione R1'],
+  ['fatti/disclaimer-corso', "doppione di avvisi.istruttore in interfaccia.yaml; se ne tiene uno solo"]
+]);
+for (const nome of [...Object.keys(contenuti.fatti).map((n) => `fatti/${n}`), ...Object.keys(contenuti.flussi).map((n) => `flussi/${n}`)]) {
+  if (usati.has(nome)) continue;
+  if (NOTI_NON_MOSTRATI.has(nome)) console.warn(`AVVISO: ${nome} non è mostrato da nessuna pagina (noto: ${NOTI_NON_MOSTRATI.get(nome)})`);
+  else errore(`contenuti/${nome}.yaml: nessuna pagina lo mostra e nessun codice lo legge`);
+}
 for (const c of contenuti.interfaccia.guscio.piede.collegamenti) {
   if (!idPagine.has(c.pagina)) errore(`piè di pagina: collegamento alla pagina "${c.pagina}", che non esiste`);
 }

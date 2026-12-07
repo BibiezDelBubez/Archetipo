@@ -39,7 +39,7 @@ const statoBase = () => ({
     occhioDominante: corpo.occhio.predefinito,
     libbraggioScelto: corpo.libbraggio.predefinito
   },
-  flussi: { 'controllo-arco': statoIniziale('controllo-arco') },
+  flussi: { 'controllo-arco': statoIniziale('controllo-arco'), 'riconosci-arco': statoIniziale('riconosci-arco') },
   calcolatori: statoCalcolatoriIniziale()
 });
 const pagina = (id, modifica = () => {}, extra = {}) => {
@@ -49,7 +49,7 @@ const pagina = (id, modifica = () => {}, extra = {}) => {
 };
 
 for (const id of idPagine()) {
-  if (!['matrice', 'quiz', 'percorso', 'controllo-arco', 'calcolatori', 'quaderno'].includes(id)) scrivi(id, pagina(id));
+  if (!['matrice', 'quiz', 'misure', 'controllo-arco', 'calcolatori', 'quaderno'].includes(id)) scrivi(id, pagina(id));
 }
 scrivi('quaderno', pagina('quaderno'));
 scrivi('quaderno--messaggio', pagina('quaderno', () => {}, { messaggio: t('messaggi.quaderno_salvato') }));
@@ -86,7 +86,7 @@ const statiPercorso = {
   errore: { aperturaCm: 'abc', occhioDominante: 'destro', libbraggioScelto: '20' },
   fuoriscala: { aperturaCm: '50', occhioDominante: 'destro', libbraggioScelto: '24' }
 };
-for (const [nome, stato] of Object.entries(statiPercorso)) scrivi(`percorso--${nome}`, pagina('percorso', (s) => { s.percorso = stato; }));
+for (const [nome, stato] of Object.entries(statiPercorso)) scrivi(`percorso--${nome}`, pagina('misure', (s) => { s.percorso = stato; }));
 
 scrivi('controllo-arco', pagina('controllo-arco'));
 

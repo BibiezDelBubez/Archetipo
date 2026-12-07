@@ -11,6 +11,15 @@ app:
 guscio:
   logo_aria: "Torna alla home di Archetipo"
   menu_aria: "Navigazione principale"
+  # Lo scudo sta sempre nell'intestazione: la sicurezza è a un tocco da qualsiasi pagina
+  sicurezza: { pagina: "sicurezza", icona: "🛡️", testo: "Sicurezza", aria: "Sicurezza: le regole che evitano guai" }
+  # Le cinque voci della barra. `sezione` è il campo omonimo delle pagine: la voce si evidenzia per tutte le pagine della sezione
+  barra:
+    - { sezione: "home", pagina: "home", icona: "🏠", testo: "Home" }
+    - { sezione: "percorso", pagina: "percorso", icona: "🧭", testo: "Percorso" }
+    - { sezione: "strumenti", pagina: "strumenti", icona: "🧰", testo: "Strumenti" }
+    - { sezione: "quaderno", pagina: "quaderno", icona: "📒", testo: "Quaderno" }
+    - { sezione: "altro", pagina: "altro", icona: "⋯", testo: "Altro" }
   piede:
     copyright: "**Archetipo** © 2026 Michel Papetti. Guida didattica e libera per il tiro con l'arco."
     nota: "Non sostituisce il corso base e l'istruttore al campo. Funziona 100% offline, nessun cookie o tracciamento."
@@ -19,6 +28,34 @@ guscio:
       - { testo: "Norme di sicurezza", pagina: "sicurezza" }
       - { testo: "Fonti e bibliografia", pagina: "fonti" }
       - { testo: "Gestione dati locali", pagina: "quaderno" }
+
+# Il percorso: i passi, nell'ordine del manuale. L'ordine e i numeri vengono da contenuti/pagine.yaml
+percorso:
+  parti:
+    prima: "Prima di tutto"
+    conoscere: "Parte 1 – Conoscere l'attrezzatura"
+    discipline: "Parte 2 – Conoscere le discipline"
+    scegliere: "Parte 3 – Scegliere"
+    misure: "Parte 4 – Le misure e l'attrezzatura"
+  testata:
+    passo: "Passo {{$numero}} di {{$totale}} · {{$parte}}"
+    in_una_riga: "In una riga:"
+    non_qui: "Qui non c'è:"
+  striscia:
+    testo: "Questa pagina usa idee che trovi in un altro passo. Ti conviene aver letto:"
+    voce: "Passo {{$numero}} · {{$titolo}}"
+    voce_senza_numero: "{{$titolo}}"
+    ho_le_basi: "Ho già le basi"
+  piede:
+    precedente: "← {{$titolo}}"
+    successivo: "{{$titolo}} →"
+    etichetta_precedente: "Passo precedente"
+    etichetta_successivo: "Prossimo passo"
+    alla_mappa: "Torna alla mappa del percorso"
+  mappa:
+    numero: "{{$numero}}."
+    letto: "✓ letto"
+    letto_aria: "Già letto"
 
 # Etichette di attendibilità dei dati (regola 6.3 di AGENTS.md)
 etichette:
@@ -34,7 +71,14 @@ avvisi:
   istruttore:
     tipo: "sicurezza"
     titolo: "Importante: Non sostituisce l'istruttore e il corso base"
+    link: { pagina: "informazioni", testo: "Leggi l'avviso completo" }
     testo: "Questa guida ti aiuta a orientarti tra termini, misure e discipline, ma non sostituisce un corso base in una società arcieristica riconosciuta (FITArco o FIARC) e l'assistenza di un istruttore qualificato per la tua sicurezza e la corretta impostazione tecnica."
+  regole_urgenti:
+    tipo: "sicurezza"
+    titolo: "Prima di toccare l'arco:"
+    riga: "con-testo"
+    testo: "Mai tirare la corda senza freccia, mai puntare verso persone o verso l'alto, mai montare la corda senza carichino."
+    link: { pagina: "sicurezza", testo: "Tutte le regole" }
   tiro_a_vuoto:
     tipo: "sicurezza"
     titolo: "Il tiro a vuoto (Dry Fire) distrugge l’arco"
@@ -64,9 +108,9 @@ flusso:
   risultato: "🎯 Risultato del percorso"
   conclusione: "Conclusione"
   consiglio: "Consiglio:"
-  indietro: "← Torna al passo precedente"
-  ricomincia: "Ricomincia percorso ↺"
-  passo: "Passo {{$numero}}"
+  indietro: "← Torna alla domanda precedente"
+  ricomincia: "Ricomincia ↺"
+  passo: "Domanda {{$numero}}"
 
 messaggi:
   misure_salvate: "Misure salvate nel tuo Quaderno di Tiro!"

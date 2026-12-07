@@ -117,6 +117,7 @@
   --larghezza-massima-contenuto: 1100px;
   --larghezza-massima-lettura: 720px;
   --altezza-barra-nav: 3.5rem;
+  --altezza-barra-inferiore: 3.5rem;
   --z-indice-nav: 50;
   --z-indice-modal: 100;
 }

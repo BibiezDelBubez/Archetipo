@@ -99,6 +99,22 @@ function riquadro(b) {
 }
 
 function collegamenti(b) {
+  if (b.variante === 'porte') {
+    const porta = (v) => `
+      <a href="#${escapeHTML(v.pagina)}" class="porta" style="border-left-color: ${colore(v.colore)};">
+        <span class="porta-icona" aria-hidden="true">${escapeHTML(v.icona)}</span>
+        <span class="porta-testo">
+          <strong>${escapeHTML(v.titolo)}</strong>
+          <span>${markdownInline(v.testo)}</span>
+        </span>
+      </a>`;
+    return `
+      <div style="margin-top: var(--spazio-4); margin-bottom: var(--spazio-4);">
+        <h2>${escapeHTML(b.titolo)}</h2>
+        ${p('color: var(--colore-testo-mutato);', markdownInline(b.descrizione))}
+        <div class="porte">${b.voci.map(porta).join('')}</div>
+      </div>`;
+  }
   if (b.variante === 'riquadri') {
     const voce = (v) => `
       <div class="scheda">
@@ -125,7 +141,7 @@ function collegamenti(b) {
 
 export const BLOCCHI_STATICI = {
   intestazione,
-  avviso: (b) => renderAvvisoDaNome(b.avviso),
+  avviso: (b) => renderAvvisoDaNome(b.avviso, b.variante),
   titolo,
   testo: testoPiccolo,
   riquadro,

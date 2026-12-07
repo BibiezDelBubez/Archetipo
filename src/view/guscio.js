@@ -1,13 +1,20 @@
 import { escapeHTML } from '../components/escape.js';
 import { markdownInline } from '../components/markdown.js';
-import { pagine } from '../model/dati.js';
 import { t, datoInterfaccia } from '../model/interfaccia.js';
 
-/** Barra di navigazione: logo e una voce di menu per ogni pagina che ha `menu` in pagine.yaml. */
+/**
+ * Intestazione: logo, scudo della sicurezza (sempre a un tocco) e barra di navigazione.
+ * La barra ha una voce per sezione (contenuti/interfaccia.yaml, `guscio.barra`): sul telefono sta in basso.
+ */
 export function renderTesta() {
-  const voci = pagine()
-    .filter((p) => p.menu)
-    .map((p) => `<a href="#${escapeHTML(p.id)}" class="nav-link">${escapeHTML(p.menu)}</a>`)
+  const scudo = datoInterfaccia('guscio.sicurezza');
+  const voci = datoInterfaccia('guscio.barra')
+    .map(
+      (v) => `<a href="#${escapeHTML(v.pagina)}" class="nav-link" data-sezione="${escapeHTML(v.sezione)}">
+            <span class="nav-icona" aria-hidden="true">${escapeHTML(v.icona)}</span>
+            <span class="nav-testo">${escapeHTML(v.testo)}</span>
+          </a>`
+    )
     .join('\n          ');
   return `
     <div class="barra-nav-inner">
@@ -15,7 +22,11 @@ export function renderTesta() {
         <span class="logo-simbolo">${escapeHTML(t('app.simbolo'))}</span>
         <span>${escapeHTML(t('app.nome'))}</span>
       </a>
-      <nav class="menu-desktop" role="navigation" aria-label="${escapeHTML(t('guscio.menu_aria'))}">
+      <a href="#${escapeHTML(scudo.pagina)}" class="scudo-sicurezza" aria-label="${escapeHTML(scudo.aria)}">
+        <span aria-hidden="true">${escapeHTML(scudo.icona)}</span>
+        <span class="scudo-testo">${escapeHTML(scudo.testo)}</span>
+      </a>
+      <nav class="barra-navigazione" role="navigation" aria-label="${escapeHTML(t('guscio.menu_aria'))}">
           ${voci}
       </nav>
     </div>`;

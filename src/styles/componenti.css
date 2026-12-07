@@ -466,3 +466,202 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* 14. Navigazione del percorso: testata, striscia "prima ti conviene", piede, mappa */
+.avviso-riga {
+  align-items: center;
+  padding: var(--spazio-2) var(--spazio-3);
+  margin-bottom: var(--spazio-2);
+}
+
+.avviso-riga p {
+  margin: 0;
+}
+
+.testata-passo {
+  margin-bottom: var(--spazio-6);
+}
+
+.testata-posizione {
+  margin: 0;
+  font-size: var(--testo-sm);
+  font-weight: var(--peso-medio);
+  color: var(--colore-testo-mutato);
+}
+
+.testata-una-riga,
+.testata-non-qui {
+  font-size: var(--testo-md);
+  color: var(--colore-testo-mutato);
+}
+
+.striscia-prima {
+  margin-bottom: var(--spazio-6);
+  padding: var(--spazio-3) var(--spazio-4);
+  background-color: var(--colore-blu-sfondo);
+  border-left: var(--bordo-spesso) solid var(--colore-blu);
+  border-radius: var(--raggio-md);
+  font-size: var(--testo-sm);
+}
+
+.striscia-prima p {
+  margin: 0 0 var(--spazio-2);
+}
+
+.striscia-prima ul {
+  margin: 0 0 var(--spazio-3);
+  padding-left: var(--spazio-5);
+}
+
+.piede-passo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--spazio-3);
+  margin-top: var(--spazio-8);
+  padding-top: var(--spazio-4);
+  border-top: var(--bordo-sottile) solid var(--colore-bordo);
+}
+
+.piede-passo .btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 2.75rem;
+}
+
+.piede-passo-etichetta {
+  font-size: var(--testo-xs);
+  opacity: 0.8;
+}
+
+.piede-passo-mappa {
+  width: 100%;
+  text-align: center;
+  font-size: var(--testo-sm);
+}
+
+.mappa-parte {
+  margin-bottom: var(--spazio-6);
+}
+
+.mappa-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-2);
+}
+
+.mappa-voce {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spazio-3);
+  padding: var(--spazio-3) var(--spazio-4);
+  background-color: var(--colore-sfondo-superficie);
+  border: var(--bordo-sottile) solid var(--colore-bordo);
+  border-radius: var(--raggio-md);
+  color: var(--colore-testo);
+  text-decoration: none;
+}
+
+.mappa-voce:hover {
+  background-color: var(--colore-sfondo-mutato);
+  text-decoration: none;
+}
+
+.mappa-numero {
+  min-width: 1.75rem;
+  font-weight: var(--peso-grassetto);
+  color: var(--colore-testo-mutato);
+}
+
+.mappa-testo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-1);
+  font-size: var(--testo-sm);
+}
+
+.mappa-testo span {
+  color: var(--colore-testo-mutato);
+}
+
+.mappa-letto {
+  font-size: var(--testo-xs);
+  color: var(--colore-bosco-scuro);
+  white-space: nowrap;
+}
+
+/* "Approfondisci" e schede apribili: chiusi finché non si toccano */
+.approfondisci {
+  margin-bottom: var(--spazio-4);
+  padding: var(--spazio-3) var(--spazio-4);
+  background-color: var(--colore-sfondo-mutato);
+  border-radius: var(--raggio-md);
+}
+
+.approfondisci > summary,
+.scheda-sommario {
+  cursor: pointer;
+}
+
+.approfondisci > summary {
+  font-weight: var(--peso-medio);
+}
+
+.scheda-sommario {
+  list-style: none;
+}
+
+.scheda-sommario::-webkit-details-marker {
+  display: none;
+}
+
+.scheda-apribile[open] > .scheda-sommario {
+  margin-bottom: var(--spazio-3);
+}
+
+/* Le tre porte della home: una riga ciascuna, grande abbastanza per il dito */
+.porte {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-3);
+  margin-top: var(--spazio-4);
+}
+
+.porta {
+  display: flex;
+  align-items: center;
+  gap: var(--spazio-4);
+  min-height: 4.5rem;
+  padding: var(--spazio-3) var(--spazio-4);
+  background-color: var(--colore-sfondo-superficie);
+  border: var(--bordo-sottile) solid var(--colore-bordo);
+  border-left: var(--bordo-spesso) solid var(--colore-bordo);
+  border-radius: var(--raggio-md);
+  color: var(--colore-testo);
+  text-decoration: none;
+}
+
+.porta:hover {
+  background-color: var(--colore-sfondo-mutato);
+  text-decoration: none;
+}
+
+.porta-icona {
+  font-size: var(--testo-2xl);
+}
+
+.porta-testo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spazio-1);
+  font-size: var(--testo-sm);
+}
+
+.porta-testo span {
+  color: var(--colore-testo-mutato);
+}

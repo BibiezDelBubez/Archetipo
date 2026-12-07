@@ -4,6 +4,7 @@
   "description": "Web app statica in italiano per principianti del tiro con l'arco",
   "type": "module",
   "scripts": {
+    "predev": "node scripts/build-data.js",
     "dev": "vite",
     "build:data": "node scripts/build-data.js",
     "prebuild": "node scripts/build-data.js",

@@ -1,5 +1,4 @@
 import { escapeHTML } from '../../components/escape.js';
-import { markdownInline } from '../../components/markdown.js';
 import { flusso, testo } from '../../model/dati.js';
 import { valutaQuiz } from '../../model/quiz.js';
 import { riempi } from '../../model/segnaposto.js';
@@ -38,7 +37,7 @@ function esito(domande, stato, q) {
 
   return `
     <header style="margin-bottom: var(--spazio-6); text-align:center;">
-      <h1>${escapeHTML(e.titolo)}</h1>
+      <h2>${escapeHTML(e.titolo)}</h2>
       <p style="font-size:var(--testo-md); color:var(--colore-testo-mutato);">${escapeHTML(e.descrizione)}</p>
     </header>
     ${pareggio}
@@ -49,7 +48,7 @@ function esito(domande, stato, q) {
     </div>
     <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:var(--spazio-3);">
       <button type="button" class="btn btn-secondario" id="btn-ricomincia-quiz">${escapeHTML(e.ricomincia)}</button>
-      <a href="#percorso" class="btn btn-primario">${escapeHTML(e.vai_al_percorso)}</a>
+      <a href="#${escapeHTML(e.pagina_successiva)}" class="btn btn-primario">${escapeHTML(e.vai_al_percorso)}</a>
     </div>`;
 }
 
@@ -68,9 +67,7 @@ function domanda(domande, stato, q) {
     .join('');
   return `
     <header style="margin-bottom: var(--spazio-6);">
-      <h1>${escapeHTML(q.titolo)}</h1>
-      <p style="color: var(--colore-testo-mutato); font-size:var(--testo-sm);">${markdownInline(q.descrizione)}</p>
-      <div style="margin-top: var(--spazio-4); background-color: var(--colore-sfondo-mutato); height: 8px; border-radius: var(--raggio-pieno); overflow: hidden;">
+      <div style="background-color: var(--colore-sfondo-mutato); height: 8px; border-radius: var(--raggio-pieno); overflow: hidden;">
         <div style="background-color: var(--colore-blu); width: ${percentuale}%; height: 100%; transition: width var(--transizione-normale);"></div>
       </div>
       <div style="display:flex; justify-content:space-between; font-size:var(--testo-xs); color:var(--colore-testo-mutato); margin-top:var(--spazio-1);">

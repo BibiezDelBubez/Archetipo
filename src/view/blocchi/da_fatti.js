@@ -3,18 +3,23 @@ import { renderScheda } from '../../components/scheda.js';
 import { renderTabella } from '../../components/tabella.js';
 import { renderBadgeAttendibilita, renderPulsanteFonteDiVoce } from '../../components/etichetta.js';
 import { fatti } from '../../model/dati.js';
+import { formattaNumeroLibero } from '../../model/formato.js';
 
 /** Blocchi che mostrano un elenco di fatti (contenuti/fatti/<nome>.yaml): schede, tabella, regole, glossario, fonti. */
+
+/** Un numero si scrive all'italiana, con l'unità se il dettaglio ne ha una; un testo resta com'è. */
+const valoreDettaglio = (valore, unita) =>
+  typeof valore === 'number' ? [formattaNumeroLibero(valore), unita].filter(Boolean).join(' ') : valore;
 
 function schede(b) {
   const stile = b.margine ? ` style="margin-bottom: var(--spazio-${b.margine});"` : '';
   const html = fatti(b.fatti)
     .map((voce) =>
       renderScheda({
-        titolo: voce[b.titolo],
+        titolo: b.titolo_fisso ?? voce[b.titolo],
         titoloEn: voce[b.titolo_en],
         inUnaRiga: voce[b.in_una_riga],
-        dettagli: b.dettagli.map((d) => ({ etichetta: d.etichetta, valore: voce[d.campo] })),
+        dettagli: b.dettagli.map((d) => ({ etichetta: d.etichetta, valore: valoreDettaglio(voce[d.campo], d.unita) })),
         voce
       })
     )

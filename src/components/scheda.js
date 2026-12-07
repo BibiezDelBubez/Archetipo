@@ -32,8 +32,9 @@ export function renderScheda({ titolo, titoloEn = '', inUnaRiga = '', dettagli =
     )
     .join('');
 
-  return `
-    <article class="scheda">
+  // Chiusa mostra nome, "In una riga" ed etichetta; toccandola si apre con i dettagli e la fonte.
+  const corpoAperto = dettagliHtml || fonteHtml;
+  const testata = `
       <header class="scheda-intestazione">
         <div>
           <h3 class="scheda-titolo">${escapeHTML(titolo)}</h3>
@@ -44,8 +45,8 @@ export function renderScheda({ titolo, titoloEn = '', inUnaRiga = '', dettagli =
         </div>
       </header>
 
-      ${rigaRapidaHtml}
-
+      ${rigaRapidaHtml}`;
+  const corpo = `
       <div class="scheda-corpo">
         ${dettagliHtml}
       </div>
@@ -53,7 +54,12 @@ export function renderScheda({ titolo, titoloEn = '', inUnaRiga = '', dettagli =
       <footer style="display:flex; justify-content:space-between; align-items:center; margin-top:auto; padding-top:var(--spazio-2);">
         <div>${fonteHtml}</div>
         <div></div>
-      </footer>
-    </article>
+      </footer>`;
+  if (!corpoAperto) return `<article class="scheda">${testata}</article>`;
+  return `
+    <details class="scheda scheda-apribile">
+      <summary class="scheda-sommario">${testata}</summary>
+      ${corpo}
+    </details>
   `;
 }

@@ -9,8 +9,11 @@ import {
   esportaProfiloJSON,
   importaProfiloJSON,
   resettaProfilo,
-  impostaValore
+  impostaValore,
+  caricaPagineLette,
+  segnaPagineLette
 } from '../model/archivio.js';
+import { passoDi, sezioneDi } from '../model/percorso_guida.js';
 import { idPagine, renderPagina } from '../view/pagina.js';
 import { renderTesta, renderPiede } from '../view/guscio.js';
 import { renderModalFonte } from '../components/etichetta.js';
@@ -26,14 +29,16 @@ function campiCalcolatori() {
   return mappa;
 }
 
-/** Un flusso iniziale per ogni blocco `flusso` presente nelle pagine. */
+/** Un flusso iniziale per ogni blocco `flusso` presente nelle pagine (anche dentro un "approfondisci"). */
 function flussiIniziali() {
   const stati = {};
-  for (const pagina of pagine()) {
-    for (const blocco of pagina.blocchi) {
+  const visita = (blocchi) => {
+    for (const blocco of blocchi) {
       if (blocco.tipo === 'flusso') stati[blocco.flusso] = statoIniziale(blocco.flusso);
+      if (blocco.blocchi) visita(blocco.blocchi);
     }
-  }
+  };
+  for (const pagina of pagine()) visita(pagina.blocchi);
   return stati;
 }
 
@@ -74,13 +79,16 @@ export class AppController {
     this.rotta = nuovaRotta;
     this.aggiornaNavigazioneUI();
     this.render();
+    // Si segna come letta dopo aver disegnato: la striscia "prima ti conviene…" guarda i passi precedenti, non questo
+    if (passoDi(this.rotta)) segnaPagineLette([this.rotta]);
     window.scrollTo(0, 0);
   }
 
+  /** Evidenzia la voce della barra a cui appartiene la pagina corrente (campo `sezione` della pagina). */
   aggiornaNavigazioneUI() {
+    const sezione = sezioneDi(this.rotta);
     for (const link of document.querySelectorAll('.nav-link')) {
-      const hash = link.getAttribute('href')?.replace('#', '');
-      if (hash === this.rotta) {
+      if (link.dataset.sezione === sezione) {
         link.classList.add('attivo');
         link.setAttribute('aria-current', 'page');
       } else {
@@ -93,7 +101,7 @@ export class AppController {
   render() {
     if (!this.container) return;
 
-    const ctx = { stato: this.stato, profilo: null, messaggio: '' };
+    const ctx = { stato: this.stato, profilo: null, messaggio: '', lette: caricaPagineLette() };
     if (this.rotta === 'quaderno') {
       ctx.profilo = caricaProfilo();
       ctx.messaggio = this.quadernoMessaggio;
@@ -116,6 +124,14 @@ export class AppController {
       }
       if (e.target.matches('#btn-chiudi-modal') || e.target.matches('#modal-fonte-backdrop')) {
         this.chiudiModalFonte();
+        return;
+      }
+
+      // "Ho già le basi": i passi consigliati prima di questa pagina si segnano come letti
+      const btnBasi = e.target.closest('.btn-ho-le-basi');
+      if (btnBasi) {
+        segnaPagineLette(passoDi(btnBasi.dataset.pagina).prima);
+        this.render();
         return;
       }
 

@@ -20,6 +20,11 @@ export function markdownInline(testo) {
     .replace(/\\$/g, '<br/>');
 }
 
+/** Come markdownInline, ma senza collegamenti: serve dove il testo sta già dentro un collegamento (non si annidano). */
+export function markdownSenzaLink(testo) {
+  return markdownInline(String(testo).replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1'));
+}
+
 export function markdown(testo) {
   const blocchi = String(testo).trim().split(/\n\s*\n/);
   return blocchi

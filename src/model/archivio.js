@@ -6,6 +6,7 @@
 import { t } from './interfaccia.js';
 
 const STORAGE_KEY = 'archetipo_profilo_personale';
+const CHIAVE_PAGINE_LETTE = 'archetipo_pagine_lette';
 
 const PROFILO_DEFAULT = {
   versione: '1.0',
@@ -115,6 +116,7 @@ export function resettaProfilo() {
   try {
     if (typeof localStorage !== 'undefined') {
       localStorage.removeItem(STORAGE_KEY);
+      localStorage.removeItem(CHIAVE_PAGINE_LETTE);
     }
     return structuredClone(PROFILO_DEFAULT);
   } catch (err) {
@@ -138,4 +140,28 @@ export function impostaValore(profilo, percorso, valore) {
 /** Legge un valore del profilo dal suo percorso; '' se manca. */
 export function leggiValore(profilo, percorso) {
   return percorso.split('.').reduce((nodo, pezzo) => nodo?.[pezzo], profilo) ?? '';
+}
+
+/** Gli id delle pagine del percorso già lette (servono ai ✓ della mappa e alla striscia "prima ti conviene"). */
+export function caricaPagineLette() {
+  try {
+    if (typeof localStorage === 'undefined') return [];
+    const lette = JSON.parse(localStorage.getItem(CHIAVE_PAGINE_LETTE) ?? '[]');
+    return Array.isArray(lette) ? lette : [];
+  } catch (err) {
+    console.warn('Errore lettura delle pagine lette:', err);
+    return [];
+  }
+}
+
+/** Segna come lette una o più pagine. */
+export function segnaPagineLette(ids) {
+  try {
+    if (typeof localStorage === 'undefined') return;
+    const lette = new Set(caricaPagineLette());
+    for (const id of ids) lette.add(id);
+    localStorage.setItem(CHIAVE_PAGINE_LETTE, JSON.stringify([...lette]));
+  } catch (err) {
+    console.error('Errore salvataggio delle pagine lette:', err);
+  }
 }
